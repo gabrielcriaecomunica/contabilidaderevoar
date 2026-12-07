@@ -1,0 +1,207 @@
+export const SITE_CONFIG = {
+  name: "Contabilidade Revoar",
+  legalName: "Contabilidade Revoar",
+  cnpj: "35.769.315/0001-82",
+  foundedYear: 2021,
+  url: "https://www.contabilidaderevoar.com.br",
+  phoneDisplay: "(47) 9 9134-0911",
+  phoneHref: "tel:+5547991340911",
+  whatsappNumber: "5547991340911",
+  email: "rafael@contabilidaderevoar.com.br",
+  niboUrl: "#espaco-do-empresario-inserir-link",
+  niboUrlIsPlaceholder: true,
+  googleReviewsUrl: "#avaliacoes-google-inserir-link",
+  regionSummary: "Itajaí e Litoral Catarinense, SC",
+  social: {
+    instagram: {
+      label: "@contabilidaderevoar",
+      url: "https://www.instagram.com/contabilidaderevoar",
+    },
+    linkedin: {
+      label: "contabilidaderevoar",
+      url: "https://www.linkedin.com/company/contabilidaderevoar",
+    },
+    facebook: {
+      label: "revoarcontabilidade",
+      url: "https://www.facebook.com/revoarcontabilidade",
+    },
+  },
+} as const;
+
+export function buildWhatsappUrl(message: string): string {
+  const encoded = encodeURIComponent(message);
+  return `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encoded}`;
+}
+
+export const WHATSAPP_LINKS = {
+  geral: buildWhatsappUrl(
+    "Olá, vim pelo site da Contabilidade Revoar e gostaria de falar com um contador."
+  ),
+  migracao: buildWhatsappUrl(
+    "Olá, gostaria de entender como funciona a migração de contabilidade para a Revoar."
+  ),
+  abertura: buildWhatsappUrl(
+    "Olá, quero abrir um CNPJ com apoio da Contabilidade Revoar."
+  ),
+  consultiva: buildWhatsappUrl(
+    "Olá, tenho interesse na contabilidade consultiva da Revoar."
+  ),
+  financeira: buildWhatsappUrl(
+    "Olá, gostaria de saber mais sobre a assessoria financeira da Revoar."
+  ),
+} as const;
+
+export interface ServiceFront {
+  code: string;
+  title: string;
+  summary: string;
+  forWho: string;
+  deliverables: string[];
+  ctaLabel: string;
+  whatsappHref: string;
+}
+
+export const SERVICE_FRONTS: ServiceFront[] = [
+  {
+    code: "01",
+    title: "Contabilidade consultiva",
+    summary:
+      "Acompanhamento diário da legislação e dos seus números para você decidir com segurança.",
+    forWho:
+      "Empresários que precisam de leitura clara de impostos, regime tributário e resultados reais todo mês.",
+    deliverables: [
+      "Apuração fiscal e contábil com revisão diária das mudanças na legislação",
+      "Análise periódica de enquadramento tributário para evitar pagamento a mais",
+      "Reuniões presenciais ou online para ler os números da operação com você",
+    ],
+    ctaLabel: "Conversar sobre contabilidade consultiva",
+    whatsappHref: WHATSAPP_LINKS.consultiva,
+  },
+  {
+    code: "02",
+    title: "Assessoria financeira",
+    summary:
+      "Clareza sobre caixa, margens e custos para sua empresa vender mais e reter lucro.",
+    forWho:
+      "Negócios em crescimento onde o faturamento sobe, mas falta visão real de quanto sobra no caixa.",
+    deliverables: [
+      "Organização do fluxo de caixa e conciliação financeira no Nibo",
+      "Acompanhamento de margem, despesas fixas e ponto de equilíbrio",
+      "Apoio direto para separar finanças da empresa e dos sócios",
+    ],
+    ctaLabel: "Conversar sobre assessoria financeira",
+    whatsappHref: WHATSAPP_LINKS.financeira,
+  },
+  {
+    code: "03",
+    title: "Abertura de CNPJ",
+    summary:
+      "Estrutura societária e tributária correta desde o primeiro dia, sem burocracia.",
+    forWho:
+      "Quem vai tirar uma empresa do papel ou formalizar uma operação no Litoral Catarinense.",
+    deliverables: [
+      "Definição de CNAEs, natureza jurídica e melhor regime tributário inicial",
+      "Protocolo completo de registro, inscrições e alvarás necessários",
+      "Configuração inicial para emissão de notas fiscais e operação regular",
+    ],
+    ctaLabel: "Abrir meu CNPJ com a Revoar",
+    whatsappHref: WHATSAPP_LINKS.abertura,
+  },
+  {
+    code: "04",
+    title: "Consultoria diária",
+    summary:
+      "Contato direto com quem conhece a sua empresa, sem abrir chamados ou esperar dias.",
+    forWho:
+      "Líderes que precisam tirar dúvidas rápidas sobre notas, contratações, contratos e decisões do dia.",
+    deliverables: [
+      "Atendimento próximo por WhatsApp e reuniões presenciais quando necessário",
+      "Orientação prática sobre pró-labore, distribuição de lucros e folha",
+      "Postura ativa dentro da rotina da empresa antes que um erro aconteça",
+    ],
+    ctaLabel: "Falar com um contador agora",
+    whatsappHref: WHATSAPP_LINKS.geral,
+  },
+];
+
+export const PROCESS_STEPS = [
+  {
+    step: "01",
+    title: "Contato inicial",
+    description:
+      "Conversamos de forma direta sobre o momento da sua empresa e o que hoje trava sua operação.",
+  },
+  {
+    step: "02",
+    title: "Documentação",
+    description:
+      "Nossa equipe coleta e organiza os documentos com você ou direto com seu contador anterior.",
+  },
+  {
+    step: "03",
+    title: "Pronto",
+    description:
+      "Sua empresa passa a operar com acompanhamento contábil e financeiro ativo no dia a dia.",
+  },
+] as const;
+
+export const CITIES = [
+  { name: "Itajaí", note: "Base regional e atendimento presencial" },
+  { name: "Navegantes", note: "Atendimento presencial na empresa" },
+  { name: "Balneário Camboriú", note: "Atendimento presencial na empresa" },
+  { name: "Itapema", note: "Atendimento presencial na empresa" },
+  { name: "Florianópolis", note: "Atendimento consultivo e presencial" },
+  { name: "São José e região", note: "Grande Florianópolis" },
+] as const;
+
+export const REVIEWS_PLACEHOLDER = [
+  {
+    id: "review-1",
+    quote:
+      "[INSERIR AVALIAÇÃO REAL 1 DO GOOGLE: depoimento verídico de cliente sobre atendimento e proximidade da equipe.]",
+    author: "[INSERIR NOME DO CLIENTE 1]",
+    company: "[INSERIR EMPRESA / CIDADE]",
+  },
+  {
+    id: "review-2",
+    quote:
+      "[INSERIR AVALIAÇÃO REAL 2 DO GOOGLE: relato real sobre troca de contador, abertura de CNPJ ou rotina financeira.]",
+    author: "[INSERIR NOME DO CLIENTE 2]",
+    company: "[INSERIR EMPRESA / CIDADE]",
+  },
+  {
+    id: "review-3",
+    quote:
+      "[INSERIR AVALIAÇÃO REAL 3 DO GOOGLE: experiência real com a consultoria diária da Contabilidade Revoar.]",
+    author: "[INSERIR NOME DO CLIENTE 3]",
+    company: "[INSERIR EMPRESA / CIDADE]",
+  },
+] as const;
+
+export const FAQ_ITEMS = [
+  {
+    question: "Como funciona a troca de contabilidade na prática?",
+    answer:
+      "Depois da conversa inicial e da assinatura do contrato, assumimos todo o contato técnico com o seu contador atual. Buscamos balancetes, livros fiscais, folha e acessos para que a virada aconteça sem parar sua empresa.",
+  },
+  {
+    question: "Preciso cobrar documentos do meu contador anterior?",
+    answer:
+      "Não. A Revoar faz a solicitação formal e o acompanhamento da entrega junto ao escritório anterior. Você não precisa intermediar essa conversa nem perder tempo cobrando arquivos.",
+  },
+  {
+    question: "O atendimento é só online ou vocês vão até a empresa?",
+    answer:
+      "Atendemos presencialmente em Itajaí, Navegantes, Balneário Camboriú, Itapema, Florianópolis, São José e região, além de manter contato diário ágil por WhatsApp e reuniões por vídeo quando for mais prático.",
+  },
+  {
+    question: "Como acompanho guias, documentos e números no dia a dia?",
+    answer:
+      "Todos os clientes têm acesso ao Espaço do Empresário no sistema Nibo. Por lá você consulta impostos, documentos contábeis, folha e informações financeiras de forma organizada, junto com o apoio direto da nossa equipe.",
+  },
+  {
+    question: "Vocês também cuidam da abertura do primeiro CNPJ?",
+    answer:
+      "Sim. Orientamos desde a escolha do regime tributário e das atividades até o registro completo, para que sua empresa já comece estruturada para pagar o imposto correto e operar com tranquilidade.",
+  },
+] as const;

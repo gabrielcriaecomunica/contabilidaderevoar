@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-manrope), system-ui, -apple-system, sans-serif;
+
+  --color-paper: #f6f4ee;
+  --color-linen: #ede9df;
+  --color-ink: #141917;
+  --color-ink-muted: #4b534e;
+  --color-hairline: #d7d1c3;
+  --color-revoar-green: #154d38;
+  --color-revoar-green-hover: #0f3b2a;
+  --color-revoar-gold: #dcb04f;
+  --color-revoar-amber: #e98f38;
+  --color-revoar-ochre: #e49a40;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f6f4ee;
+    color: #141917;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f6f4ee;
+    color: #141917;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: #dcb04f;
+    color: #141917;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Transição discreta no scroll */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-item[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
