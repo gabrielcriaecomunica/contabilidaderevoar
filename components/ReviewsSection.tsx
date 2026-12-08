@@ -1,12 +1,7 @@
-"use client";
-
-import { useState } from "react";
 import { GOOGLE_REVIEWS, SITE_CONFIG } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
 
 export function ReviewsSection() {
-  const [paused, setPaused] = useState(false);
-
   return (
     <section
       id="avaliacoes"
@@ -27,21 +22,12 @@ export function ReviewsSection() {
             </h2>
           </Reveal>
 
-          <div className="flex flex-wrap items-center gap-4 lg:justify-end">
-            <button
-              type="button"
-              onClick={() => setPaused((prev) => !prev)}
-              aria-pressed={paused}
-              className="rounded-xl border border-hairline bg-linen/50 px-4 py-2.5 text-xs font-semibold text-ink transition-colors hover:border-revoar-green hover:bg-linen"
-            >
-              {paused ? "Retomar rolagem" : "Pausar rolagem"}
-            </button>
-
+          <div className="flex items-center lg:justify-end">
             <a
               href={SITE_CONFIG.googleReviewsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-revoar-green px-4 py-2.5 text-xs font-semibold text-paper transition-colors hover:bg-revoar-green-hover"
+              className="inline-flex items-center gap-2 rounded-xl bg-revoar-green px-5 py-3 text-xs font-semibold text-paper transition-colors hover:bg-revoar-green-hover"
             >
               <span>Ver todas no Google</span>
               <svg
@@ -74,10 +60,7 @@ export function ReviewsSection() {
         />
 
         <div className="overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-          <div
-            className="reviews-marquee-track gap-5 px-5 sm:px-8"
-            style={paused ? { animationPlayState: "paused" } : undefined}
-          >
+          <div className="reviews-marquee-track gap-5 px-5 sm:px-8">
             {[0, 1].map((dupIndex) => (
               <div
                 key={dupIndex}
