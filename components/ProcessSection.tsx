@@ -14,15 +14,18 @@ export function ProcessSection() {
               <h2 className="mt-4 font-display text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-4xl">
                 Do primeiro contato à operação em três passos.
               </h2>
+              <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
+                Processo enxuto e conduzido por nossa equipe do início ao fim.
+              </p>
             </div>
 
             <a
               href={WHATSAPP_LINKS.geral}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-xl border border-revoar-green/35 bg-paper px-5 py-3 text-xs font-bold uppercase tracking-[0.1em] text-revoar-green transition-colors hover:bg-revoar-green hover:text-paper"
+              className="inline-flex items-center gap-2.5 self-start rounded-xl bg-revoar-green px-5 py-3.5 text-xs font-bold tracking-wide text-paper transition-colors hover:bg-revoar-green-hover lg:self-auto"
             >
-              <span>Dar o passo 01 no WhatsApp</span>
+              <span>Começar pela etapa 01</span>
               <svg
                 width="14"
                 height="14"
@@ -41,60 +44,119 @@ export function ProcessSection() {
           </div>
         </Reveal>
 
-        <div className="relative mt-14">
-          <div
-            aria-hidden="true"
-            className="hidden h-px w-full bg-hairline lg:block"
-          />
+        <div className="mt-12 grid grid-cols-1 gap-5 lg:grid-cols-3 lg:gap-6">
+          {PROCESS_STEPS.map((item, idx) => {
+            const isFinalStep = idx === PROCESS_STEPS.length - 1;
+            const progressWidth =
+              idx === 0 ? "w-1/3" : idx === 1 ? "w-2/3" : "w-full";
 
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-3 lg:gap-10">
-            {PROCESS_STEPS.map((item, idx) => {
-              const offsetClass =
-                idx === 0
-                  ? "lg:pt-14"
-                  : idx === 1
-                    ? "lg:pt-7"
-                    : "lg:pt-0";
+            return (
+              <Reveal key={item.step} delayMs={idx * 70} className="h-full">
+                <div
+                  className={`flex h-full flex-col justify-between rounded-3xl border p-7 sm:p-8 ${
+                    isFinalStep
+                      ? "border-ink bg-ink text-paper"
+                      : "border-hairline bg-paper text-ink"
+                  }`}
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-3">
+                      <span
+                        className={`inline-flex items-center rounded-lg px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] tabular-nums ${
+                          isFinalStep
+                            ? "bg-revoar-gold text-ink"
+                            : "bg-revoar-gold-soft text-revoar-green"
+                        }`}
+                      >
+                        Etapa {item.step}
+                      </span>
+                      <span
+                        className={`text-xs font-medium tabular-nums ${
+                          isFinalStep ? "text-paper/65" : "text-ink-muted"
+                        }`}
+                      >
+                        {idx + 1} / 3
+                      </span>
+                    </div>
 
-              return (
-                <Reveal key={item.step} delayMs={idx * 90}>
-                  <div className={`relative ${offsetClass}`}>
-                    <div className="overflow-hidden rounded-2xl border border-hairline bg-paper">
+                    <div
+                      aria-hidden="true"
+                      className={`mt-5 h-1 w-full overflow-hidden rounded-md ${
+                        isFinalStep ? "bg-paper/15" : "bg-linen"
+                      }`}
+                    >
                       <div
-                        aria-hidden="true"
-                        className={`h-1.5 w-full ${
-                          idx === 2
+                        className={`h-full rounded-md ${progressWidth} ${
+                          isFinalStep
                             ? "bg-gradient-to-r from-revoar-gold to-revoar-amber"
                             : "bg-revoar-green"
                         }`}
                       />
-                      <div className="p-7 sm:p-8">
-                        <div className="flex items-center justify-between border-b border-hairline pb-4">
-                          <span className="text-xs font-bold uppercase tracking-[0.14em] text-revoar-green tabular-nums">
-                            Etapa {item.step}
-                          </span>
-                          <span
-                            aria-hidden="true"
-                            className={`h-2.5 w-2.5 rounded-sm ${
-                              idx === 2 ? "bg-revoar-amber" : "bg-revoar-gold"
-                            }`}
-                          />
-                        </div>
-
-                        <h3 className="mt-5 font-display text-2xl font-bold text-ink">
-                          {item.title}
-                        </h3>
-
-                        <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
-                          {item.description}
-                        </p>
-                      </div>
                     </div>
+
+                    <h3
+                      className={`mt-6 font-display text-2xl font-bold tracking-[-0.02em] ${
+                        isFinalStep ? "text-paper" : "text-ink"
+                      }`}
+                    >
+                      {item.title}
+                    </h3>
+
+                    <p
+                      className={`mt-3 text-sm leading-relaxed sm:text-base ${
+                        isFinalStep ? "text-paper/80" : "text-ink-muted"
+                      }`}
+                    >
+                      {item.description}
+                    </p>
                   </div>
-                </Reveal>
-              );
-            })}
-          </div>
+
+                  <div
+                    className={`mt-8 border-t pt-4 text-xs font-semibold ${
+                      isFinalStep
+                        ? "border-paper/15 text-revoar-gold"
+                        : "border-hairline text-revoar-green"
+                    }`}
+                  >
+                    {idx === 0 && (
+                      <a
+                        href={WHATSAPP_LINKS.geral}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 hover:underline"
+                      >
+                        <span>Iniciar conversa no WhatsApp</span>
+                        <svg
+                          width="13"
+                          height="13"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          aria-hidden="true"
+                          className="shrink-0"
+                        >
+                          <path
+                            d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
+                            stroke="currentColor"
+                            strokeWidth="1.6"
+                          />
+                        </svg>
+                      </a>
+                    )}
+                    {idx === 1 && (
+                      <span>
+                        Coleta com você ou direto com seu contador atual
+                      </span>
+                    )}
+                    {idx === 2 && (
+                      <span>
+                        Espaço do Empresário no Nibo + consultoria diária
+                      </span>
+                    )}
+                  </div>
+                </div>
+              </Reveal>
+            );
+          })}
         </div>
       </div>
     </section>
