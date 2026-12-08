@@ -69,6 +69,11 @@ export default function RootLayout({
     email: SITE_CONFIG.email,
     foundingDate: "2021",
     taxID: SITE_CONFIG.cnpj,
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: "5.0",
+      reviewCount: String(SITE_CONFIG.googleReviewCount),
+    },
     areaServed: [
       { "@type": "City", name: "Itajaí" },
       { "@type": "City", name: "Navegantes" },

@@ -10,7 +10,9 @@ export const SITE_CONFIG = {
   email: "rafael@contabilidaderevoar.com.br",
   niboUrl: "#espaco-do-empresario-inserir-link",
   niboUrlIsPlaceholder: true,
-  googleReviewsUrl: "#avaliacoes-google-inserir-link",
+  googleReviewsUrl: "https://share.google/yRKv8Md0VqvwhgjE0",
+  googleRating: "5,0",
+  googleReviewCount: 49,
   regionSummary: "Itajaí e Litoral Catarinense, SC",
   social: {
     instagram: {
@@ -154,27 +156,27 @@ export const CITIES = [
   { name: "São José e região", note: "Grande Florianópolis" },
 ] as const;
 
-export const REVIEWS_PLACEHOLDER = [
+export const GOOGLE_REVIEWS = [
   {
     id: "review-1",
     quote:
-      "[INSERIR AVALIAÇÃO REAL 1 DO GOOGLE: depoimento verídico de cliente sobre atendimento e proximidade da equipe.]",
-    author: "[INSERIR NOME DO CLIENTE 1]",
-    company: "[INSERIR EMPRESA / CIDADE]",
+      "Sendo muito sincero, nunca vi um atendimento tão próximo e tão especializado como o do Rafael, além das questões de conhecimento gigantesco sobre a profissão, ainda temos uma \"assessoria\" absurda em relação à outras questões que envolvem até a própria gestão e vida financeira da empresa, sempre muito atencioso e ágil em resolver todo tipo de questão, somos fã número 1. Indico pra qualquer pessoa!",
+    author: "STUDIO MOH",
+    meta: "Avaliação 5 estrelas no Google",
   },
   {
     id: "review-2",
     quote:
-      "[INSERIR AVALIAÇÃO REAL 2 DO GOOGLE: relato real sobre troca de contador, abertura de CNPJ ou rotina financeira.]",
-    author: "[INSERIR NOME DO CLIENTE 2]",
-    company: "[INSERIR EMPRESA / CIDADE]",
+      "Ótimo atendimento, com serviços personalizados de alto nível. Desde a abertura empresarial até a consultoria de rotina, a Revoar resolve os assuntos burocráticos de uma empresa com toda excelência.",
+    author: "Caroline Lourenço",
+    meta: "Avaliação 5 estrelas no Google",
   },
   {
     id: "review-3",
     quote:
-      "[INSERIR AVALIAÇÃO REAL 3 DO GOOGLE: experiência real com a consultoria diária da Contabilidade Revoar.]",
-    author: "[INSERIR NOME DO CLIENTE 3]",
-    company: "[INSERIR EMPRESA / CIDADE]",
+      "Muito profissional e atencioso, me orientou em todas as minhas dúvidas com paciência e profissionalismo! Confio 100% em deixar a contabilidade do meu estúdio nas mãos dele! Recomendo muito!!!",
+    author: "Thalissa Bechtold",
+    meta: "Avaliação 5 estrelas no Google",
   },
 ] as const;
 

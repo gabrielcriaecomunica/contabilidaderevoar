@@ -1,4 +1,4 @@
-import { REVIEWS_PLACEHOLDER, SITE_CONFIG } from "@/lib/site-data";
+import { GOOGLE_REVIEWS, SITE_CONFIG } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
 
 export function ReviewsSection() {
@@ -11,35 +11,55 @@ export function ReviewsSection() {
               Prova social
             </p>
             <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-ink sm:text-4xl">
-              Avaliação 5 estrelas no Google.
+              Nota {SITE_CONFIG.googleRating} no Google com{" "}
+              <span className="tabular-nums">
+                {SITE_CONFIG.googleReviewCount}
+              </span>{" "}
+              avaliações.
             </h2>
           </Reveal>
 
           <div className="flex flex-col items-start gap-2 lg:items-end">
             <p className="text-sm text-ink-muted">
-              [INSERIR QUANTIDADE DE AVALIAÇÕES REAIS NO GOOGLE]
+              Relatos reais de empresários atendidos pela Contabilidade Revoar.
             </p>
             <a
               href={SITE_CONFIG.googleReviewsUrl}
-              className="text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green underline decoration-hairline underline-offset-4 hover:decoration-revoar-green"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green underline decoration-hairline underline-offset-4 transition-colors hover:decoration-revoar-green"
             >
-              [INSERIR LINK DO GOOGLE MEU NEGÓCIO]
+              <span>Ver todas as avaliações no Google</span>
+              <svg
+                width="13"
+                height="13"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+                className="shrink-0"
+              >
+                <path
+                  d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                />
+              </svg>
             </a>
           </div>
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-3 lg:gap-12">
-          {REVIEWS_PLACEHOLDER.map((item, idx) => (
+          {GOOGLE_REVIEWS.map((item, idx) => (
             <Reveal key={item.id} delayMs={idx * 70}>
-              <article className="flex h-full flex-col justify-between border-l border-revoar-gold pl-6">
-                <blockquote className="font-serif text-lg leading-relaxed text-ink">
-                  {item.quote}
+              <article className="flex h-full flex-col justify-between border-l-2 border-revoar-gold pl-6">
+                <blockquote className="font-serif text-base leading-relaxed text-ink sm:text-lg">
+                  &ldquo;{item.quote}&rdquo;
                 </blockquote>
                 <footer className="mt-6 border-t border-hairline pt-4">
                   <p className="text-sm font-semibold text-ink">
                     {item.author}
                   </p>
-                  <p className="text-xs text-ink-muted">{item.company}</p>
+                  <p className="text-xs text-ink-muted">{item.meta}</p>
                 </footer>
               </article>
             </Reveal>

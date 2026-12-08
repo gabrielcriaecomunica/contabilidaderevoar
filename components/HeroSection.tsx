@@ -4,7 +4,10 @@ import { QuickContactWidget } from "./QuickContactWidget";
 
 const HERO_CREDENTIALS = [
   { label: "Fundada em", value: String(SITE_CONFIG.foundedYear) },
-  { label: "Avaliação no Google", value: "5 estrelas" },
+  {
+    label: "Avaliação no Google",
+    value: `${SITE_CONFIG.googleRating} (${SITE_CONFIG.googleReviewCount})`,
+  },
   { label: "Atuação presencial", value: "Litoral Catarinense" },
   { label: "Sistema do cliente", value: "Nibo" },
 ] as const;
