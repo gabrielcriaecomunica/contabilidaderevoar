@@ -1,4 +1,4 @@
-import { PROCESS_STEPS } from "@/lib/site-data";
+import { PROCESS_STEPS, WHATSAPP_LINKS } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
 
 export function ProcessSection() {
@@ -6,17 +6,41 @@ export function ProcessSection() {
     <section id="como-funciona" className="border-b border-hairline bg-linen/55">
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
         <Reveal>
-          <div className="max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
-              Como funciona
-            </p>
-            <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-ink sm:text-4xl">
-              Do primeiro contato à operação em três passos.
-            </h2>
+          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+            <div className="max-w-2xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
+                Como funciona
+              </p>
+              <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-ink sm:text-4xl">
+                Do primeiro contato à operação em três passos.
+              </h2>
+            </div>
+
+            <a
+              href={WHATSAPP_LINKS.geral}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2.5 border-b border-revoar-green pb-1.5 text-xs font-bold uppercase tracking-[0.12em] text-revoar-green transition-colors hover:border-ink hover:text-ink"
+            >
+              <span>Dar o passo 01 no WhatsApp</span>
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+                className="shrink-0"
+              >
+                <path
+                  d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                />
+              </svg>
+            </a>
           </div>
         </Reveal>
 
-        {/* Trajetória escalonada: referência sutil ao conceito Revoar de subida sem ilustrações */}
         <div className="relative mt-14">
           <div
             aria-hidden="true"

@@ -1,72 +1,90 @@
-import { SITE_CONFIG } from "@/lib/site-data";
+import { SITE_CONFIG, WHATSAPP_LINKS } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
+
+const PILLARS = [
+  {
+    title: "Fundada em 2021, ritmo atual",
+    description:
+      "Escritório jovem e próximo, com linguagem direta e zero burocracia nas respostas.",
+  },
+  {
+    title: "Leitura diária da legislação",
+    description:
+      "Acompanhamos mudanças fiscais todos os dias para proteger o caixa da sua empresa.",
+  },
+  {
+    title: "Tecnologia aplicada no Nibo",
+    description:
+      "Documentos, guias e indicadores organizados no Espaço do Empresário para consulta imediata.",
+  },
+] as const;
 
 export function AboutSection() {
   return (
     <section id="sobre" className="border-b border-hairline bg-linen/45">
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
-          <div className="lg:col-span-5">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-6">
             <Reveal>
-              <div className="flex aspect-[4/5] flex-col justify-between border border-hairline bg-linen p-8">
-                <span className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
-                  Equipe Contabilidade Revoar
-                </span>
-                <p className="font-serif text-lg text-ink-muted">
-                  [INSERIR FOTO REAL DA EQUIPE E DO ESCRITÓRIO]
-                </p>
-                <div className="border-t border-hairline pt-4 text-xs text-ink-muted tabular-nums">
-                  Fundada em {SITE_CONFIG.foundedYear} · Litoral Catarinense
-                </div>
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
+                Sobre a Revoar
+              </p>
+              <h2 className="mt-4 font-serif text-3xl leading-[1.12] tracking-[-0.02em] text-ink sm:text-4xl lg:text-[2.65rem]">
+                Contabilidade que sai do papel e senta na mesa com você.
+              </h2>
+
+              <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
+                Desde {SITE_CONFIG.foundedYear}, substituímos a contabilidade
+                distante por acompanhamento diário dentro da realidade do
+                empresário catarinense.
+              </p>
+
+              <div className="mt-8">
+                <a
+                  href={WHATSAPP_LINKS.geral}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-3 border border-ink px-6 py-3.5 text-xs font-bold uppercase tracking-[0.12em] text-ink transition-colors hover:bg-ink hover:text-paper"
+                >
+                  <span>Agendar conversa com sócio</span>
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    aria-hidden="true"
+                    className="shrink-0"
+                  >
+                    <path
+                      d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                    />
+                  </svg>
+                </a>
               </div>
             </Reveal>
           </div>
 
-          <div className="lg:col-span-7">
-            <Reveal delayMs={80}>
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
-                Sobre o escritório
-              </p>
-              <h2 className="mt-4 font-serif text-3xl leading-[1.14] tracking-[-0.02em] text-ink sm:text-4xl">
-                Espírito jovem no ritmo, rigor técnico na legislação.
-              </h2>
-
-              <div className="mt-8 space-y-5 text-base leading-relaxed text-ink-muted sm:text-lg">
-                <p>
-                  Fundada em {SITE_CONFIG.foundedYear}, a Contabilidade Revoar
-                  nasceu para substituir a contabilidade distante e burocrática
-                  por uma atuação próxima do empresário.
-                </p>
-                <p>
-                  Acompanhamos a legislação diariamente e usamos tecnologia no
-                  dia a dia para estar dentro da sua empresa, apoiando decisões
-                  que protegem o caixa e aumentam o lucro.
-                </p>
-              </div>
-
-              <div className="mt-10 grid grid-cols-1 gap-6 border-t border-hairline pt-8 sm:grid-cols-3">
-                <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
-                    Fundação
-                  </p>
-                  <p className="mt-2 font-serif text-2xl text-ink tabular-nums">
-                    {SITE_CONFIG.foundedYear}
+          <div className="border-t border-hairline lg:col-span-6">
+            {PILLARS.map((pillar, idx) => (
+              <Reveal key={pillar.title} delayMs={idx * 70}>
+                <div className="border-b border-hairline py-6">
+                  <div className="flex items-center gap-3">
+                    <span
+                      aria-hidden="true"
+                      className="h-2 w-2 shrink-0 bg-revoar-gold"
+                    />
+                    <h3 className="font-serif text-xl font-medium text-ink sm:text-2xl">
+                      {pillar.title}
+                    </h3>
+                  </div>
+                  <p className="mt-2.5 pl-5 text-sm leading-relaxed text-ink-muted sm:text-base">
+                    {pillar.description}
                   </p>
                 </div>
-                <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
-                    Acompanhamento
-                  </p>
-                  <p className="mt-2 font-serif text-2xl text-ink">Diário</p>
-                </div>
-                <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
-                    Sistema do cliente
-                  </p>
-                  <p className="mt-2 font-serif text-2xl text-ink">Nibo</p>
-                </div>
-              </div>
-            </Reveal>
+              </Reveal>
+            ))}
           </div>
         </div>
       </div>

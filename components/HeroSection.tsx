@@ -1,13 +1,21 @@
 import Link from "next/link";
 import { SITE_CONFIG, WHATSAPP_LINKS } from "@/lib/site-data";
+import { QuickContactWidget } from "./QuickContactWidget";
+
+const HERO_CREDENTIALS = [
+  { label: "Fundada em", value: String(SITE_CONFIG.foundedYear) },
+  { label: "Avaliação no Google", value: "5 estrelas" },
+  { label: "Atuação presencial", value: "Litoral Catarinense" },
+  { label: "Sistema do cliente", value: "Nibo" },
+] as const;
 
 export function HeroSection() {
   return (
     <section className="border-b border-hairline bg-paper">
-      <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-end lg:gap-14">
+      <div className="mx-auto max-w-7xl px-5 pt-12 pb-10 sm:px-8 sm:pt-16 sm:pb-12 lg:px-12 lg:pt-20 lg:pb-16">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-14">
           <div className="lg:col-span-7">
-            <div className="mb-8 inline-flex items-center gap-3 border-b border-revoar-gold pb-2 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
+            <div className="mb-7 inline-flex items-center gap-3 border-b border-revoar-gold pb-2 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
               <span>Avaliação 5 estrelas no Google</span>
               <span aria-hidden="true" className="text-ink-muted">
                 /
@@ -15,7 +23,7 @@ export function HeroSection() {
               <span className="text-ink-muted">Litoral Catarinense</span>
             </div>
 
-            <h1 className="font-serif text-4xl leading-[1.08] font-normal tracking-[-0.025em] text-ink sm:text-5xl lg:text-[3.75rem]">
+            <h1 className="font-serif text-4xl leading-[1.06] font-normal tracking-[-0.025em] text-ink sm:text-5xl lg:text-[3.75rem]">
               Contabilidade consultiva que atua dentro da sua empresa.
             </h1>
 
@@ -24,20 +32,21 @@ export function HeroSection() {
               lucrar mais e deixar a burocracia de lado.
             </p>
 
-            <div className="mt-9 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
+            <div className="mt-9 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-7">
               <a
                 href={WHATSAPP_LINKS.geral}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 bg-revoar-gold px-7 py-4 text-sm font-bold tracking-wide text-ink transition-colors hover:bg-revoar-amber focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                className="inline-flex items-center gap-3 bg-revoar-green px-7 py-4 text-sm font-bold tracking-wide text-paper transition-colors hover:bg-revoar-green-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
               >
-                <span>Fale com seu contador</span>
+                <span>Falar com seu contador</span>
                 <svg
                   width="16"
                   height="16"
                   viewBox="0 0 16 16"
                   fill="none"
                   aria-hidden="true"
+                  className="shrink-0"
                 >
                   <path
                     d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
@@ -49,40 +58,29 @@ export function HeroSection() {
 
               <Link
                 href="/servicos"
-                className="text-sm font-semibold text-revoar-green underline decoration-hairline underline-offset-8 transition-colors hover:decoration-revoar-green"
+                className="text-sm font-semibold text-ink underline decoration-hairline underline-offset-8 transition-colors hover:text-revoar-green hover:decoration-revoar-green"
               >
-                Ver frentes de atuação
+                Conhecer as frentes de atuação
               </Link>
             </div>
           </div>
 
           <div className="lg:col-span-5">
-            <div className="relative flex min-h-[300px] flex-col justify-between bg-ink p-8 text-paper sm:min-h-[360px] sm:p-10">
-              <div className="flex items-center justify-between border-b border-paper/15 pb-4 text-xs uppercase tracking-[0.14em] text-paper/70">
-                <span>Desde {SITE_CONFIG.foundedYear}</span>
-                <span className="tabular-nums">{SITE_CONFIG.phoneDisplay}</span>
-              </div>
-
-              <div className="my-8 border-l-2 border-revoar-gold pl-5">
-                <p className="font-serif text-xl leading-snug text-paper sm:text-2xl">
-                  Leitura diária da legislação e presença real no seu negócio.
-                </p>
-                <p className="mt-3 text-xs tracking-wide text-paper/65">
-                  [INSERIR FOTO REAL DO ESCRITÓRIO OU DOS SÓCIOS]
-                </p>
-              </div>
-
-              <div className="flex items-center justify-between pt-4">
-                <span className="text-xs font-medium text-revoar-gold">
-                  Itajaí · Balneário Camboriú · Florianópolis
-                </span>
-                <div
-                  aria-hidden="true"
-                  className="h-px w-12 bg-gradient-to-r from-revoar-gold to-revoar-amber"
-                />
-              </div>
-            </div>
+            <QuickContactWidget />
           </div>
+        </div>
+
+        <div className="mt-14 grid grid-cols-2 gap-6 border-t border-hairline pt-8 sm:grid-cols-4">
+          {HERO_CREDENTIALS.map((item) => (
+            <div key={item.label} className="border-l border-revoar-gold pl-4">
+              <p className="text-xs font-medium uppercase tracking-[0.1em] text-ink-muted">
+                {item.label}
+              </p>
+              <p className="mt-1 font-serif text-xl text-ink tabular-nums sm:text-2xl">
+                {item.value}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </section>

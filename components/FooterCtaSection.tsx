@@ -25,7 +25,20 @@ export function FooterCtaSection() {
               className="inline-flex items-center gap-3 bg-revoar-gold px-7 py-4 text-sm font-bold text-ink transition-colors hover:bg-revoar-amber focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper"
             >
               <span>Falar com seu contador</span>
-              <span aria-hidden="true">-&gt;</span>
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+                className="shrink-0"
+              >
+                <path
+                  d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                />
+              </svg>
             </a>
             <a
               href={`mailto:${SITE_CONFIG.email}`}
