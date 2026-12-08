@@ -16,20 +16,23 @@ export function FaqSection() {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
                 Dúvidas comuns
               </p>
-              <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-ink sm:text-4xl">
+              <h2 className="mt-4 font-display text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-4xl">
                 Perguntas antes de abrir ou migrar sua empresa.
               </h2>
             </Reveal>
           </div>
 
-          <div className="border-t border-hairline lg:col-span-8">
+          <div className="space-y-3 lg:col-span-8">
             {FAQ_ITEMS.map((item, idx) => {
               const isOpen = openIndex === idx;
               const panelId = `faq-panel-${idx}`;
               const buttonId = `faq-button-${idx}`;
 
               return (
-                <div key={item.question} className="border-b border-hairline">
+                <div
+                  key={item.question}
+                  className="rounded-2xl border border-hairline bg-linen/30 px-6 transition-colors hover:border-revoar-green/35"
+                >
                   <h3>
                     <button
                       id={buttonId}
@@ -37,14 +40,14 @@ export function FaqSection() {
                       aria-expanded={isOpen}
                       aria-controls={panelId}
                       onClick={() => setOpenIndex(isOpen ? null : idx)}
-                      className="flex w-full items-center justify-between gap-6 py-6 text-left transition-colors hover:text-revoar-green focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-revoar-green"
+                      className="flex w-full items-center justify-between gap-6 py-5 text-left transition-colors hover:text-revoar-green focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-revoar-green"
                     >
-                      <span className="font-serif text-lg font-medium text-ink sm:text-xl">
+                      <span className="font-display text-base font-bold text-ink sm:text-lg">
                         {item.question}
                       </span>
                       <span
                         aria-hidden="true"
-                        className="shrink-0 text-xl font-light text-revoar-green tabular-nums"
+                        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-revoar-gold-soft text-base font-bold text-revoar-green tabular-nums"
                       >
                         {isOpen ? "-" : "+"}
                       </span>
@@ -56,7 +59,7 @@ export function FaqSection() {
                       id={panelId}
                       role="region"
                       aria-labelledby={buttonId}
-                      className="pb-6 pr-8 text-sm leading-relaxed text-ink-muted sm:text-base"
+                      className="pb-5 pr-8 text-sm leading-relaxed text-ink-muted sm:text-base"
                     >
                       {item.answer}
                     </div>

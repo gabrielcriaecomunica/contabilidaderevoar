@@ -29,7 +29,7 @@ export function AboutSection() {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
                 Sobre a Revoar
               </p>
-              <h2 className="mt-4 font-serif text-3xl leading-[1.12] tracking-[-0.02em] text-ink sm:text-4xl lg:text-[2.65rem]">
+              <h2 className="mt-4 font-display text-3xl font-bold leading-[1.12] tracking-[-0.025em] text-ink sm:text-4xl lg:text-[2.6rem]">
                 Contabilidade que sai do papel e senta na mesa com você.
               </h2>
 
@@ -44,7 +44,7 @@ export function AboutSection() {
                   href={WHATSAPP_LINKS.geral}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 border border-ink px-6 py-3.5 text-xs font-bold uppercase tracking-[0.12em] text-ink transition-colors hover:bg-ink hover:text-paper"
+                  className="inline-flex items-center gap-3 rounded-xl bg-revoar-green px-6 py-4 text-xs font-bold uppercase tracking-[0.12em] text-paper transition-colors hover:bg-revoar-green-hover"
                 >
                   <span>Agendar conversa com sócio</span>
                   <svg
@@ -66,16 +66,16 @@ export function AboutSection() {
             </Reveal>
           </div>
 
-          <div className="border-t border-hairline lg:col-span-6">
+          <div className="space-y-4 lg:col-span-6">
             {PILLARS.map((pillar, idx) => (
               <Reveal key={pillar.title} delayMs={idx * 70}>
-                <div className="border-b border-hairline py-6">
+                <div className="rounded-2xl border border-hairline bg-paper p-6">
                   <div className="flex items-center gap-3">
                     <span
                       aria-hidden="true"
-                      className="h-2 w-2 shrink-0 bg-revoar-gold"
+                      className="h-2.5 w-2.5 shrink-0 rounded-sm bg-gradient-to-br from-revoar-gold to-revoar-amber"
                     />
-                    <h3 className="font-serif text-xl font-medium text-ink sm:text-2xl">
+                    <h3 className="font-display text-lg font-bold text-ink sm:text-xl">
                       {pillar.title}
                     </h3>
                   </div>

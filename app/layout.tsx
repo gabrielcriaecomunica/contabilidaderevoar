@@ -3,17 +3,17 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/site-data";
 
-const fraunces = localFont({
-  src: "./fonts/fraunces-latin.woff2",
-  weight: "100 900",
-  variable: "--font-fraunces",
+const plusJakarta = localFont({
+  src: "./fonts/plus-jakarta-sans-latin.woff2",
+  weight: "400 800",
+  variable: "--font-plus-jakarta",
   display: "swap",
 });
 
-const manrope = localFont({
-  src: "./fonts/manrope-latin.woff2",
-  weight: "200 800",
-  variable: "--font-manrope",
+const ibmPlex = localFont({
+  src: "./fonts/ibm-plex-sans-latin.woff2",
+  weight: "400 700",
+  variable: "--font-ibm-plex",
   display: "swap",
 });
 
@@ -90,7 +90,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="pt-BR" className={`${fraunces.variable} ${manrope.variable}`}>
+    <html lang="pt-BR" className={`${plusJakarta.variable} ${ibmPlex.variable}`}>
       <body className="min-h-screen bg-paper text-ink antialiased selection:bg-revoar-gold selection:text-ink">
         <script
           type="application/ld+json"

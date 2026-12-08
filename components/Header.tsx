@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { label: "Serviços", href: "/servicos" },
   { label: "Como funciona", href: "/#como-funciona" },
   { label: "Sobre", href: "/#sobre" },
+  { label: "Avaliações", href: "/#avaliacoes" },
   { label: "Contato", href: "/#contato" },
 ];
 
@@ -22,7 +23,7 @@ export function Header() {
           <Link
             href="/"
             aria-label="Contabilidade Revoar, página inicial"
-            className="flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-revoar-green"
+            className="flex items-center rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-revoar-green"
           >
             <Image
               src="/images/logo-revoar-dark.png"
@@ -44,13 +45,13 @@ export function Header() {
 
         <nav
           aria-label="Navegação principal"
-          className="hidden items-center gap-7 lg:flex"
+          className="hidden items-center gap-6 lg:flex"
         >
           {NAV_LINKS.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-ink transition-colors hover:text-revoar-green focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-revoar-green"
+              className="rounded-lg px-2 py-1 text-sm font-medium text-ink transition-colors hover:text-revoar-green focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-revoar-green"
             >
               {item.label}
             </Link>
@@ -65,7 +66,7 @@ export function Header() {
                 ? "[INSERIR URL DO ESPAÇO DO EMPRESÁRIO NO NIBO]"
                 : "Acessar Espaço do Empresário no Nibo"
             }
-            className="border border-hairline px-4 py-2.5 text-xs font-semibold tracking-wide text-ink transition-colors hover:border-ink hover:bg-linen focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-revoar-green"
+            className="rounded-xl border border-hairline bg-linen/50 px-4 py-2.5 text-xs font-semibold tracking-wide text-ink transition-colors hover:border-revoar-green hover:bg-linen focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-revoar-green"
           >
             Espaço do Empresário
           </a>
@@ -73,7 +74,7 @@ export function Header() {
             href={WHATSAPP_LINKS.geral}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-revoar-green px-5 py-2.5 text-xs font-semibold tracking-wide text-paper transition-colors hover:bg-revoar-green-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+            className="rounded-xl bg-revoar-green px-5 py-2.5 text-xs font-semibold tracking-wide text-paper transition-colors hover:bg-revoar-green-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
           >
             Fale com seu contador
           </a>
@@ -84,7 +85,7 @@ export function Header() {
             href={WHATSAPP_LINKS.geral}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-revoar-green px-3.5 py-2 text-xs font-semibold text-paper transition-colors hover:bg-revoar-green-hover"
+            className="rounded-xl bg-revoar-green px-3.5 py-2 text-xs font-semibold text-paper transition-colors hover:bg-revoar-green-hover"
           >
             WhatsApp
           </a>
@@ -94,7 +95,7 @@ export function Header() {
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
             aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
-            className="flex h-9 w-9 items-center justify-center border border-hairline text-ink transition-colors hover:bg-linen"
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-hairline text-ink transition-colors hover:bg-linen"
           >
             <svg
               width="18"
@@ -126,13 +127,13 @@ export function Header() {
           id="mobile-menu"
           className="border-t border-hairline bg-paper px-5 py-6 lg:hidden"
         >
-          <nav aria-label="Menu móvel" className="flex flex-col gap-4">
+          <nav aria-label="Menu móvel" className="flex flex-col gap-3">
             {NAV_LINKS.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setMenuOpen(false)}
-                className="border-b border-hairline pb-3 text-base font-medium text-ink"
+                className="rounded-xl border border-hairline/70 px-4 py-3 text-base font-medium text-ink transition-colors hover:bg-linen"
               >
                 {item.label}
               </Link>
@@ -140,7 +141,7 @@ export function Header() {
             <a
               href={SITE_CONFIG.niboUrl}
               onClick={() => setMenuOpen(false)}
-              className="mt-1 border border-hairline px-4 py-3 text-center text-sm font-semibold text-ink"
+              className="mt-1 rounded-xl border border-hairline bg-linen/60 px-4 py-3 text-center text-sm font-semibold text-ink"
             >
               Espaço do Empresário (Nibo)
             </a>

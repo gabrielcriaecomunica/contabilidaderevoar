@@ -4,14 +4,14 @@ import { SITE_CONFIG, WHATSAPP_LINKS } from "@/lib/site-data";
 
 export function FooterCtaSection() {
   return (
-    <footer id="contato" className="bg-ink text-paper pb-16 lg:pb-0">
+    <footer id="contato" className="bg-ink pb-16 text-paper lg:pb-0">
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
-        <div className="grid grid-cols-1 gap-10 border-b border-paper/15 pb-16 lg:grid-cols-12 lg:items-end">
+        <div className="grid grid-cols-1 gap-10 rounded-3xl border border-paper/15 bg-paper/[0.04] p-8 sm:p-12 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-8">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-gold">
               Próximo passo
             </p>
-            <h2 className="mt-4 font-serif text-3xl leading-[1.12] tracking-[-0.02em] text-paper sm:text-5xl">
+            <h2 className="mt-4 font-display text-3xl font-bold leading-[1.12] tracking-[-0.025em] text-paper sm:text-4xl lg:text-5xl">
               Pronto para ter uma contabilidade que anda junto com a sua
               empresa?
             </h2>
@@ -22,7 +22,7 @@ export function FooterCtaSection() {
               href={WHATSAPP_LINKS.geral}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 bg-revoar-gold px-7 py-4 text-sm font-bold text-ink transition-colors hover:bg-revoar-amber focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper"
+              className="inline-flex items-center gap-3 rounded-xl bg-gradient-to-r from-revoar-gold to-revoar-amber px-7 py-4 text-sm font-bold text-ink transition-opacity hover:opacity-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper"
             >
               <span>Falar com seu contador</span>
               <svg

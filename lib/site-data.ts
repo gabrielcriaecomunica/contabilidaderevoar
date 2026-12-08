@@ -160,23 +160,65 @@ export const GOOGLE_REVIEWS = [
   {
     id: "review-1",
     quote:
-      "Sendo muito sincero, nunca vi um atendimento tão próximo e tão especializado como o do Rafael, além das questões de conhecimento gigantesco sobre a profissão, ainda temos uma \"assessoria\" absurda em relação à outras questões que envolvem até a própria gestão e vida financeira da empresa, sempre muito atencioso e ágil em resolver todo tipo de questão, somos fã número 1. Indico pra qualquer pessoa!",
+      "Nunca vi um atendimento tão próximo e tão especializado como o do Rafael, sempre muito atencioso e ágil em resolver todo tipo de questão, além da assessoria na gestão e vida financeira da empresa.",
     author: "STUDIO MOH",
-    meta: "Avaliação 5 estrelas no Google",
+    meta: "5 estrelas no Google",
   },
   {
     id: "review-2",
     quote:
-      "Ótimo atendimento, com serviços personalizados de alto nível. Desde a abertura empresarial até a consultoria de rotina, a Revoar resolve os assuntos burocráticos de uma empresa com toda excelência.",
+      "Ótimo atendimento, com serviços personalizados de alto nível. Desde a abertura empresarial até a consultoria de rotina, a Revoar resolve os assuntos burocráticos com excelência.",
     author: "Caroline Lourenço",
-    meta: "Avaliação 5 estrelas no Google",
+    meta: "5 estrelas no Google",
   },
   {
     id: "review-3",
     quote:
-      "Muito profissional e atencioso, me orientou em todas as minhas dúvidas com paciência e profissionalismo! Confio 100% em deixar a contabilidade do meu estúdio nas mãos dele! Recomendo muito!!!",
+      "Muito profissional e atencioso, me orientou em todas as minhas dúvidas com paciência e profissionalismo. Confio 100% em deixar a contabilidade do meu estúdio nas mãos dele.",
     author: "Thalissa Bechtold",
-    meta: "Avaliação 5 estrelas no Google",
+    meta: "5 estrelas no Google",
+  },
+  {
+    id: "review-4",
+    quote:
+      "Excelência em tudo o que fazem, sem sombra de dúvidas o melhor da região. Minha empresa muito bem atendida e cumpre com os prazos estabelecidos.",
+    author: "William De Souza Gomes",
+    meta: "WM Elétrica · 5 estrelas no Google",
+  },
+  {
+    id: "review-5",
+    quote:
+      "Atendimento muito profissional e eficaz. Fui atendido pelo Rafael em mais de uma situação e sempre foi muito prestativo, propondo soluções claras para cada caso.",
+    author: "Fernando Rebêllo",
+    meta: "5 estrelas no Google",
+  },
+  {
+    id: "review-6",
+    quote:
+      "Rafael realiza um trabalho de excelência. Sua postura profissional e seu conhecimento fizeram a diferença na escolha do profissional para a demanda que precisei.",
+    author: "Samanta Francez",
+    meta: "5 estrelas no Google",
+  },
+  {
+    id: "review-7",
+    quote:
+      "O atendimento da Revoar é disparado o melhor. Agradeço muito ao Rafa por tirar muitas dúvidas, descomplicar o contábil da minha empresa e estar sempre disposto a ajudar.",
+    author: "Christiane Cabral",
+    meta: "5 estrelas no Google",
+  },
+  {
+    id: "review-8",
+    quote:
+      "Simplesmente surpreendente, atendimento extremamente qualificado. Com tanta qualidade e expertise fui obrigada a fechar o contrato com vocês.",
+    author: "Ediane Romani",
+    meta: "5 estrelas no Google",
+  },
+  {
+    id: "review-9",
+    quote:
+      "Profissional muito bem preparado. Fez todo o processo de abertura do meu CNPJ com muita agilidade!",
+    author: "Luisa Fernanda Berto",
+    meta: "5 estrelas no Google",
   },
 ] as const;
 

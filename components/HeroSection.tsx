@@ -15,18 +15,21 @@ const HERO_CREDENTIALS = [
 export function HeroSection() {
   return (
     <section className="border-b border-hairline bg-paper">
-      <div className="mx-auto max-w-7xl px-5 pt-12 pb-10 sm:px-8 sm:pt-16 sm:pb-12 lg:px-12 lg:pt-20 lg:pb-16">
+      <div className="mx-auto max-w-7xl px-5 pt-12 pb-12 sm:px-8 sm:pt-16 sm:pb-14 lg:px-12 lg:pt-20 lg:pb-16">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-14">
           <div className="lg:col-span-7">
-            <div className="mb-7 inline-flex items-center gap-3 border-b border-revoar-gold pb-2 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
-              <span>Avaliação 5 estrelas no Google</span>
-              <span aria-hidden="true" className="text-ink-muted">
-                /
+            <div className="mb-7 inline-flex items-center gap-2.5 rounded-xl border border-revoar-gold/50 bg-revoar-gold-soft px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.1em] text-revoar-green">
+              <span>
+                {SITE_CONFIG.googleRating} no Google (
+                {SITE_CONFIG.googleReviewCount} avaliações)
               </span>
-              <span className="text-ink-muted">Litoral Catarinense</span>
+              <span aria-hidden="true" className="text-revoar-amber">
+                ·
+              </span>
+              <span>Litoral Catarinense</span>
             </div>
 
-            <h1 className="font-serif text-4xl leading-[1.06] font-normal tracking-[-0.025em] text-ink sm:text-5xl lg:text-[3.75rem]">
+            <h1 className="font-display text-4xl leading-[1.08] font-bold tracking-[-0.03em] text-ink sm:text-5xl lg:text-[3.55rem]">
               Contabilidade consultiva que atua dentro da sua empresa.
             </h1>
 
@@ -35,12 +38,12 @@ export function HeroSection() {
               lucrar mais e deixar a burocracia de lado.
             </p>
 
-            <div className="mt-9 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-7">
+            <div className="mt-9 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
               <a
                 href={WHATSAPP_LINKS.geral}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 bg-revoar-green px-7 py-4 text-sm font-bold tracking-wide text-paper transition-colors hover:bg-revoar-green-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                className="inline-flex items-center gap-3 rounded-xl bg-revoar-green px-7 py-4 text-sm font-bold tracking-wide text-paper transition-colors hover:bg-revoar-green-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
               >
                 <span>Falar com seu contador</span>
                 <svg
@@ -61,7 +64,7 @@ export function HeroSection() {
 
               <Link
                 href="/servicos"
-                className="text-sm font-semibold text-ink underline decoration-hairline underline-offset-8 transition-colors hover:text-revoar-green hover:decoration-revoar-green"
+                className="rounded-xl border border-hairline bg-linen/50 px-5 py-4 text-sm font-semibold text-ink transition-colors hover:border-revoar-green hover:bg-linen"
               >
                 Conhecer as frentes de atuação
               </Link>
@@ -73,13 +76,16 @@ export function HeroSection() {
           </div>
         </div>
 
-        <div className="mt-14 grid grid-cols-2 gap-6 border-t border-hairline pt-8 sm:grid-cols-4">
+        <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-4">
           {HERO_CREDENTIALS.map((item) => (
-            <div key={item.label} className="border-l border-revoar-gold pl-4">
-              <p className="text-xs font-medium uppercase tracking-[0.1em] text-ink-muted">
+            <div
+              key={item.label}
+              className="rounded-2xl border border-hairline bg-linen/50 px-5 py-4"
+            >
+              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-revoar-green">
                 {item.label}
               </p>
-              <p className="mt-1 font-serif text-xl text-ink tabular-nums sm:text-2xl">
+              <p className="mt-1.5 font-display text-lg font-bold text-ink tabular-nums sm:text-xl">
                 {item.value}
               </p>
             </div>

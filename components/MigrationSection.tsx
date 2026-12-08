@@ -11,7 +11,7 @@ export function MigrationSection() {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-gold">
                 Troca de contador
               </p>
-              <h2 className="mt-4 font-serif text-3xl leading-[1.12] tracking-[-0.02em] text-paper sm:text-4xl lg:text-[2.75rem]">
+              <h2 className="mt-4 font-display text-3xl font-bold leading-[1.12] tracking-[-0.025em] text-paper sm:text-4xl lg:text-[2.65rem]">
                 Você não precisa cobrar nada do seu contador atual.
               </h2>
               <p className="mt-5 max-w-lg text-base leading-relaxed text-paper/80">
@@ -24,7 +24,7 @@ export function MigrationSection() {
                   href={WHATSAPP_LINKS.migracao}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 bg-revoar-gold px-7 py-4 text-sm font-bold text-ink transition-colors hover:bg-revoar-amber focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper"
+                  className="inline-flex items-center gap-3 rounded-xl bg-gradient-to-r from-revoar-gold to-revoar-amber px-7 py-4 text-sm font-bold text-ink transition-opacity hover:opacity-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper"
                 >
                   <span>Pedir migração pelo WhatsApp</span>
                   <svg
@@ -48,27 +48,27 @@ export function MigrationSection() {
 
           <div className="lg:col-span-6">
             <Reveal delayMs={100}>
-              <div className="grid grid-cols-1 gap-6 border-t border-paper/20 pt-8 sm:grid-cols-2">
-                <div className="border-l border-paper/25 pl-5">
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div className="rounded-2xl border border-paper/15 bg-paper/[0.04] p-6">
                   <p className="text-xs font-semibold uppercase tracking-[0.14em] text-paper/65">
                     O que você faz
                   </p>
-                  <p className="mt-3 font-serif text-xl text-paper">
+                  <p className="mt-3 font-display text-xl font-semibold text-paper">
                     Autoriza a troca em uma conversa.
                   </p>
-                  <p className="mt-2 text-sm leading-relaxed text-paper/70">
+                  <p className="mt-2.5 text-sm leading-relaxed text-paper/75">
                     Sem telefonemas constrangedores nem cobrança de arquivos.
                   </p>
                 </div>
 
-                <div className="border-l-2 border-revoar-gold pl-5">
+                <div className="rounded-2xl border border-revoar-gold/50 bg-paper/[0.07] p-6">
                   <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-gold">
                     O que a Revoar faz
                   </p>
-                  <p className="mt-3 font-serif text-xl text-paper">
+                  <p className="mt-3 font-display text-xl font-semibold text-paper">
                     Busca tudo e assume a operação.
                   </p>
-                  <p className="mt-2 text-sm leading-relaxed text-paper/75">
+                  <p className="mt-2.5 text-sm leading-relaxed text-paper/80">
                     Coletamos balancetes, folha, livros e acessos direto com o
                     escritório anterior.
                   </p>

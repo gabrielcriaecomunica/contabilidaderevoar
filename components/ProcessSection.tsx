@@ -11,7 +11,7 @@ export function ProcessSection() {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
                 Como funciona
               </p>
-              <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-ink sm:text-4xl">
+              <h2 className="mt-4 font-display text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-4xl">
                 Do primeiro contato à operação em três passos.
               </h2>
             </div>
@@ -20,7 +20,7 @@ export function ProcessSection() {
               href={WHATSAPP_LINKS.geral}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 border-b border-revoar-green pb-1.5 text-xs font-bold uppercase tracking-[0.12em] text-revoar-green transition-colors hover:border-ink hover:text-ink"
+              className="inline-flex items-center gap-2.5 rounded-xl border border-revoar-green/35 bg-paper px-5 py-3 text-xs font-bold uppercase tracking-[0.1em] text-revoar-green transition-colors hover:bg-revoar-green hover:text-paper"
             >
               <span>Dar o passo 01 no WhatsApp</span>
               <svg
@@ -51,34 +51,44 @@ export function ProcessSection() {
             {PROCESS_STEPS.map((item, idx) => {
               const offsetClass =
                 idx === 0
-                  ? "lg:pt-16"
+                  ? "lg:pt-14"
                   : idx === 1
-                    ? "lg:pt-8"
+                    ? "lg:pt-7"
                     : "lg:pt-0";
 
               return (
                 <Reveal key={item.step} delayMs={idx * 90}>
                   <div className={`relative ${offsetClass}`}>
-                    <div className="border-t-2 border-revoar-green bg-paper p-7 sm:p-8">
-                      <div className="flex items-center justify-between border-b border-hairline pb-4">
-                        <span className="text-xs font-semibold uppercase tracking-[0.16em] text-revoar-green tabular-nums">
-                          Etapa {item.step}
-                        </span>
-                        <span
-                          aria-hidden="true"
-                          className={`h-2 w-2 ${
-                            idx === 2 ? "bg-revoar-amber" : "bg-revoar-gold"
-                          }`}
-                        />
+                    <div className="overflow-hidden rounded-2xl border border-hairline bg-paper">
+                      <div
+                        aria-hidden="true"
+                        className={`h-1.5 w-full ${
+                          idx === 2
+                            ? "bg-gradient-to-r from-revoar-gold to-revoar-amber"
+                            : "bg-revoar-green"
+                        }`}
+                      />
+                      <div className="p-7 sm:p-8">
+                        <div className="flex items-center justify-between border-b border-hairline pb-4">
+                          <span className="text-xs font-bold uppercase tracking-[0.14em] text-revoar-green tabular-nums">
+                            Etapa {item.step}
+                          </span>
+                          <span
+                            aria-hidden="true"
+                            className={`h-2.5 w-2.5 rounded-sm ${
+                              idx === 2 ? "bg-revoar-amber" : "bg-revoar-gold"
+                            }`}
+                          />
+                        </div>
+
+                        <h3 className="mt-5 font-display text-2xl font-bold text-ink">
+                          {item.title}
+                        </h3>
+
+                        <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
+                          {item.description}
+                        </p>
                       </div>
-
-                      <h3 className="mt-5 font-serif text-2xl font-medium text-ink">
-                        {item.title}
-                      </h3>
-
-                      <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
-                        {item.description}
-                      </p>
                     </div>
                   </div>
                 </Reveal>

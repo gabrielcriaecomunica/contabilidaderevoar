@@ -12,7 +12,7 @@ export function ServicesIndexSection() {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
                 O que a Revoar resolve
               </p>
-              <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-ink sm:text-4xl">
+              <h2 className="mt-4 font-display text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-4xl">
                 Menos papelada, mais margem no fim do mês.
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-ink-muted sm:text-base">
@@ -21,7 +21,7 @@ export function ServicesIndexSection() {
               </p>
               <Link
                 href="/servicos"
-                className="mt-7 inline-flex items-center gap-3 border border-ink px-5 py-3 text-xs font-semibold uppercase tracking-[0.1em] text-ink transition-colors hover:bg-ink hover:text-paper"
+                className="mt-7 inline-flex items-center gap-3 rounded-xl border border-ink px-5 py-3 text-xs font-semibold uppercase tracking-[0.1em] text-ink transition-colors hover:bg-ink hover:text-paper"
               >
                 <span>Detalhar todos os serviços</span>
                 <svg
@@ -42,22 +42,22 @@ export function ServicesIndexSection() {
             </Reveal>
           </div>
 
-          <div className="border-t border-hairline lg:col-span-8">
+          <div className="space-y-3 lg:col-span-8">
             {SERVICE_FRONTS.map((service, index) => (
               <Reveal key={service.code} delayMs={index * 60}>
                 <a
                   href={service.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group grid grid-cols-1 gap-3 border-b border-hairline py-7 transition-colors hover:bg-linen/70 sm:grid-cols-12 sm:items-center sm:gap-5 sm:px-4"
+                  className="group grid grid-cols-1 gap-3 rounded-2xl border border-hairline bg-linen/35 p-6 transition-colors hover:border-revoar-green/40 hover:bg-linen sm:grid-cols-12 sm:items-center sm:gap-5"
                 >
                   <div className="sm:col-span-1">
-                    <span className="text-xs font-semibold tracking-[0.14em] text-revoar-green tabular-nums">
+                    <span className="inline-block rounded-lg bg-revoar-gold-soft px-2.5 py-1 text-xs font-bold tracking-wider text-revoar-green tabular-nums">
                       {service.code}
                     </span>
                   </div>
                   <div className="sm:col-span-4">
-                    <h3 className="font-serif text-xl font-medium text-ink transition-colors group-hover:text-revoar-green sm:text-2xl">
+                    <h3 className="font-display text-lg font-bold text-ink transition-colors group-hover:text-revoar-green sm:text-xl">
                       {service.title}
                     </h3>
                   </div>

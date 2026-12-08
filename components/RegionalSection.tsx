@@ -11,58 +11,56 @@ export function RegionalSection() {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
                 Atuação regional
               </p>
-              <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-ink sm:text-4xl">
+              <h2 className="mt-4 font-display text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-4xl">
                 Presença real no Litoral Catarinense.
               </h2>
               <p className="mt-5 text-base leading-relaxed text-ink-muted">
                 Visitamos sua empresa, conhecemos o mercado da região e sentamos
                 na mesa com você.
               </p>
-              <p className="mt-4 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
+              <div className="mt-6 inline-block rounded-xl border border-revoar-gold/45 bg-revoar-gold-soft px-4 py-2.5 text-xs font-semibold text-revoar-green">
                 Clique na sua cidade para agendar um atendimento presencial
-              </p>
+              </div>
             </Reveal>
           </div>
 
-          <div className="lg:col-span-7">
-            <div className="border-t border-hairline">
-              {CITIES.map((city, idx) => {
-                const cityWhatsapp = buildWhatsappUrl(
-                  `Olá! Minha empresa fica em ${city.name} e gostaria de agendar um atendimento presencial com a Contabilidade Revoar.`
-                );
-                return (
-                  <Reveal key={city.name} delayMs={idx * 45}>
-                    <a
-                      href={cityWhatsapp}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group flex flex-col justify-between gap-2 border-b border-hairline py-4 transition-colors hover:bg-linen/60 sm:flex-row sm:items-center sm:px-3"
-                    >
-                      <span className="font-serif text-xl text-ink transition-colors group-hover:text-revoar-green sm:text-2xl">
-                        {city.name}
-                      </span>
-                      <span className="inline-flex items-center gap-2 text-xs font-medium tracking-wide text-ink-muted uppercase group-hover:text-revoar-green">
-                        <span>{city.note}</span>
-                        <svg
-                          width="13"
-                          height="13"
-                          viewBox="0 0 16 16"
-                          fill="none"
-                          aria-hidden="true"
-                          className="shrink-0"
-                        >
-                          <path
-                            d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
-                            stroke="currentColor"
-                            strokeWidth="1.6"
-                          />
-                        </svg>
-                      </span>
-                    </a>
-                  </Reveal>
-                );
-              })}
-            </div>
+          <div className="space-y-2.5 lg:col-span-7">
+            {CITIES.map((city, idx) => {
+              const cityWhatsapp = buildWhatsappUrl(
+                `Olá! Minha empresa fica em ${city.name} e gostaria de agendar um atendimento presencial com a Contabilidade Revoar.`
+              );
+              return (
+                <Reveal key={city.name} delayMs={idx * 45}>
+                  <a
+                    href={cityWhatsapp}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex flex-col justify-between gap-2 rounded-2xl border border-hairline bg-linen/30 px-5 py-4 transition-colors hover:border-revoar-green/40 hover:bg-linen sm:flex-row sm:items-center"
+                  >
+                    <span className="font-display text-lg font-bold text-ink transition-colors group-hover:text-revoar-green sm:text-xl">
+                      {city.name}
+                    </span>
+                    <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-wide text-ink-muted uppercase group-hover:text-revoar-green">
+                      <span>{city.note}</span>
+                      <svg
+                        width="13"
+                        height="13"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        aria-hidden="true"
+                        className="shrink-0"
+                      >
+                        <path
+                          d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
+                          stroke="currentColor"
+                          strokeWidth="1.6"
+                        />
+                      </svg>
+                    </span>
+                  </a>
+                </Reveal>
+              );
+            })}
           </div>
         </div>
       </div>
