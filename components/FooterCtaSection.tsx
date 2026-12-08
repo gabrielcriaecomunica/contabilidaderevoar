@@ -116,14 +116,6 @@ export function FooterCtaSection() {
                   WhatsApp e telefone: {SITE_CONFIG.phoneDisplay}
                 </a>
               </li>
-              <li>
-                <a
-                  href={`mailto:${SITE_CONFIG.email}`}
-                  className="hover:text-paper"
-                >
-                  {SITE_CONFIG.email}
-                </a>
-              </li>
               <li className="flex flex-wrap gap-x-4 gap-y-2 pt-2 text-xs text-paper/65">
                 <a
                   href={SITE_CONFIG.social.instagram.url}
