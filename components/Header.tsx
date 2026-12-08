@@ -19,29 +19,20 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-hairline bg-paper">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8 lg:px-12">
-        <div className="flex items-center gap-6">
-          <Link
-            href="/"
-            aria-label="Contabilidade Revoar, página inicial"
-            className="flex items-center rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-revoar-green"
-          >
-            <Image
-              src="/images/logo-revoar-dark.png"
-              alt="Contabilidade Revoar"
-              width={160}
-              height={54}
-              priority
-              className="h-10 w-auto sm:h-11"
-            />
-          </Link>
-
-          <a
-            href={SITE_CONFIG.phoneHref}
-            className="hidden border-l border-hairline pl-6 text-xs font-medium tracking-wide text-ink-muted tabular-nums transition-colors hover:text-revoar-green xl:inline-block"
-          >
-            {SITE_CONFIG.phoneDisplay}
-          </a>
-        </div>
+        <Link
+          href="/"
+          aria-label="Contabilidade Revoar, página inicial"
+          className="flex items-center rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-revoar-green"
+        >
+          <Image
+            src="/images/logo-revoar-dark.png"
+            alt="Contabilidade Revoar"
+            width={160}
+            height={54}
+            priority
+            className="h-10 w-auto sm:h-11"
+          />
+        </Link>
 
         <nav
           aria-label="Navegação principal"
