@@ -14,9 +14,6 @@ export function ProcessSection() {
                   três passos.
                 </span>
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
-                Processo enxuto e conduzido por nossa equipe do início ao fim.
-              </p>
             </div>
 
             <a

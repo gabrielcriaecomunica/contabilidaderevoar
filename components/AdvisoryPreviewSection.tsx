@@ -78,10 +78,6 @@ export function AdvisoryPreviewSection() {
                   decidir com segurança.
                 </span>
               </h2>
-              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
-                Em vez de guias soltas por e-mail, você enxerga composição de
-                impostos, Fator R, faturamento e prazos no mesmo padrão visual.
-              </p>
             </div>
 
             <a

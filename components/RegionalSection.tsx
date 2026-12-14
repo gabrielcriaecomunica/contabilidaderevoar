@@ -14,10 +14,6 @@ export function RegionalSection() {
                   Litoral Catarinense.
                 </span>
               </h2>
-              <p className="mt-5 text-base leading-relaxed text-ink-muted">
-                Visitamos sua empresa, conhecemos o mercado da região e sentamos
-                na mesa com você.
-              </p>
               <div className="bg-ivory-veil mt-6 rounded-2xl border border-hairline border-l-2 border-l-champagne px-5 py-4 text-xs font-medium text-ink">
                 Clique na sua cidade ao lado para agendar um atendimento
                 presencial.

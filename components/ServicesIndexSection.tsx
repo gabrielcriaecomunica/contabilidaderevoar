@@ -16,10 +16,6 @@ export function ServicesIndexSection() {
                 </span>{" "}
                 no fim do mês.
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-ink-muted sm:text-base">
-                Escolha uma frente ao lado para conversar direto pelo WhatsApp
-                ou veja o escopo completo.
-              </p>
               <Link
                 href="/servicos"
                 className="mt-7 inline-flex items-center gap-3 rounded-xl border border-revoar-green/35 bg-paper px-5 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green transition-colors hover:bg-revoar-green hover:text-ivory"

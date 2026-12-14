@@ -20,10 +20,6 @@ export function MigrationSection() {
                   contador atual.
                 </span>
               </h2>
-              <p className="mt-5 max-w-lg text-base leading-relaxed text-ivory/80">
-                A Revoar assume a transição, busca os documentos com o
-                escritório anterior e organiza sua rotina sem parar sua empresa.
-              </p>
 
               <div className="mt-8">
                 <a

@@ -129,11 +129,6 @@ export default function ServicesPage() {
                 <h2 className="mt-3 font-display text-3xl leading-tight font-semibold text-ivory sm:text-4xl">
                   Já tem contador hoje? A Revoar faz a troca inteira por você.
                 </h2>
-                <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
-                  Solicitamos toda a documentação contábil, fiscal e trabalhista
-                  diretamente ao escritório anterior, sem desgaste nem pausa na
-                  sua operação.
-                </p>
               </div>
               <div className="lg:col-span-4 lg:text-right">
                 <a

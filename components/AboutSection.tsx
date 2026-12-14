@@ -1,4 +1,4 @@
-import { SITE_CONFIG, WHATSAPP_LINKS } from "@/lib/site-data";
+import { WHATSAPP_LINKS } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
 
 const PILLARS = [
@@ -33,12 +33,6 @@ export function AboutSection() {
                 </span>{" "}
                 com você.
               </h2>
-
-              <blockquote className="mt-7 border-l-2 border-champagne pl-5 font-editorial-italic text-lg leading-relaxed text-revoar-green sm:text-xl">
-                Desde {SITE_CONFIG.foundedYear}, substituímos a contabilidade
-                distante por acompanhamento diário dentro da realidade do
-                empresário catarinense.
-              </blockquote>
 
               <div className="mt-8">
                 <a
