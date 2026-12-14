@@ -63,7 +63,7 @@ export function AboutSection() {
               <div className="mt-8 overflow-hidden rounded-2xl border border-hairline bg-paper">
                 <Image
                   src="/images/mesa-consultiva.jpg"
-                  alt="Mesa executiva de reunião com notebook, caderno em marfim, caneta verde com detalhe champanhe e café"
+                  alt="Mesa de contabilidade consultiva com painel financeiro em verde e marfim no notebook, demonstrativos contábeis impressos, calculadora, caneta verde e dossiê"
                   width={1376}
                   height={768}
                   className="aspect-[16/9] w-full object-cover"
