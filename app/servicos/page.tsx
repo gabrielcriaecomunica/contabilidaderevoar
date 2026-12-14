@@ -4,6 +4,7 @@ import { FloatingWhatsapp } from "@/components/FloatingWhatsapp";
 import { FooterCtaSection } from "@/components/FooterCtaSection";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
+import { RevoarWatermark } from "@/components/RevoarWatermark";
 import { SERVICE_FRONTS, WHATSAPP_LINKS } from "@/lib/site-data";
 
 export const metadata: Metadata = {
@@ -20,17 +21,20 @@ export default function ServicesPage() {
     <>
       <Header />
       <main className="bg-paper">
-        <section className="border-b border-hairline">
+        <section className="border-b border-hairline bg-ivory/50">
           <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
             <Link
               href="/"
-              className="inline-flex items-center gap-2 rounded-xl border border-hairline bg-linen/50 px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green transition-colors hover:border-revoar-green hover:bg-linen"
+              className="inline-flex items-center gap-2 rounded-xl border border-champagne/60 bg-paper px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green transition-colors hover:border-revoar-green hover:bg-ivory"
             >
               &lt;- Voltar para a página inicial
             </Link>
 
-            <h1 className="mt-8 max-w-4xl font-display text-4xl font-bold leading-[1.1] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">
-              Serviços pensados para quem decide os rumos da empresa todo dia.
+            <h1 className="mt-8 max-w-4xl font-display text-4xl leading-[1.1] font-semibold tracking-[-0.02em] text-ink sm:text-5xl lg:text-6xl">
+              Serviços pensados para quem decide os rumos da empresa{" "}
+              <span className="font-editorial-italic font-normal text-revoar-green">
+                todo dia.
+              </span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
@@ -46,12 +50,12 @@ export default function ServicesPage() {
             <div className="space-y-6">
               {SERVICE_FRONTS.map((service, idx) => (
                 <Reveal key={service.code} delayMs={idx * 50}>
-                  <article className="grid grid-cols-1 gap-8 rounded-3xl border border-hairline bg-linen/35 p-7 sm:p-10 lg:grid-cols-12 lg:gap-12">
+                  <article className="bg-ivory-veil grid grid-cols-1 gap-8 rounded-3xl border border-hairline p-7 sm:p-10 lg:grid-cols-12 lg:gap-12">
                     <div className="lg:col-span-4">
-                      <span className="inline-block rounded-lg bg-revoar-gold-soft px-3 py-1 text-xs font-bold tracking-[0.12em] text-revoar-green tabular-nums">
+                      <span className="font-num text-2xl text-old-gold tabular-nums">
                         {service.code}
                       </span>
-                      <h2 className="mt-4 font-display text-2xl font-bold text-ink sm:text-3xl">
+                      <h2 className="mt-3 font-display text-2xl font-semibold text-ink sm:text-3xl">
                         {service.title}
                       </h2>
                       <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
@@ -60,21 +64,21 @@ export default function ServicesPage() {
                     </div>
 
                     <div className="lg:col-span-5">
-                      <p className="text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-old-gold">
                         Para quem é
                       </p>
                       <p className="mt-2 text-sm leading-relaxed text-ink sm:text-base">
                         {service.forWho}
                       </p>
 
-                      <p className="mt-6 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
+                      <p className="mt-6 text-[11px] font-semibold uppercase tracking-[0.14em] text-old-gold">
                         O que entregamos
                       </p>
                       <ul className="mt-3 space-y-2.5 text-sm leading-relaxed text-ink-muted sm:text-base">
                         {service.deliverables.map((item) => (
                           <li
                             key={item}
-                            className="border-l-2 border-revoar-gold pl-4"
+                            className="border-l-2 border-champagne pl-4"
                           >
                             {item}
                           </li>
@@ -87,7 +91,7 @@ export default function ServicesPage() {
                         href={service.whatsappHref}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-revoar-green px-5 py-3.5 text-left text-xs font-semibold tracking-wide text-paper transition-colors hover:bg-revoar-green-hover"
+                        className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-revoar-green px-5 py-3.5 text-left text-xs font-semibold tracking-wide text-ivory transition-colors hover:bg-forest"
                       >
                         <span>{service.ctaLabel}</span>
                         <svg
@@ -113,17 +117,19 @@ export default function ServicesPage() {
           </div>
         </section>
 
-        <section className="bg-ink text-paper">
-          <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-12">
-            <div className="grid grid-cols-1 gap-8 rounded-3xl border border-paper/15 bg-paper/[0.04] p-8 sm:p-12 lg:grid-cols-12 lg:items-center">
+        <section className="bg-forest-diagonal relative overflow-hidden text-ivory">
+          <RevoarWatermark className="absolute -right-12 -bottom-12 h-72 w-72 text-champagne/[0.05]" />
+
+          <div className="relative z-10 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-12">
+            <div className="grid grid-cols-1 gap-8 rounded-3xl border border-champagne/30 bg-ivory/[0.04] p-8 sm:p-12 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-8">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-gold">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-champagne">
                   Migração assistida
                 </p>
-                <h2 className="mt-3 font-display text-3xl font-bold leading-tight text-paper sm:text-4xl">
+                <h2 className="mt-3 font-display text-3xl leading-tight font-semibold text-ivory sm:text-4xl">
                   Já tem contador hoje? A Revoar faz a troca inteira por você.
                 </h2>
-                <p className="mt-3 max-w-2xl text-sm leading-relaxed text-paper/75 sm:text-base">
+                <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
                   Solicitamos toda a documentação contábil, fiscal e trabalhista
                   diretamente ao escritório anterior, sem desgaste nem pausa na
                   sua operação.
@@ -134,7 +140,7 @@ export default function ServicesPage() {
                   href={WHATSAPP_LINKS.migracao}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 rounded-xl bg-gradient-to-r from-revoar-gold to-revoar-amber px-6 py-4 text-sm font-bold text-ink transition-opacity hover:opacity-95"
+                  className="bg-champagne-gradient inline-flex items-center gap-3 rounded-xl px-6 py-4 text-sm font-bold text-forest transition-opacity hover:opacity-95"
                 >
                   <span>Iniciar migração pelo WhatsApp</span>
                   <svg

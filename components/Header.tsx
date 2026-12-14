@@ -17,7 +17,7 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-hairline bg-paper">
+    <header className="sticky top-0 z-40 bg-paper">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8 lg:px-12">
         <Link
           href="/"
@@ -54,12 +54,8 @@ export function Header() {
             href={SITE_CONFIG.niboUrl}
             target="_blank"
             rel="noopener noreferrer"
-            title={
-              SITE_CONFIG.niboUrlIsPlaceholder
-                ? "[INSERIR URL DO ESPAÇO DO EMPRESÁRIO NO NIBO]"
-                : "Acessar Espaço do Empresário no Nibo"
-            }
-            className="rounded-xl border border-hairline bg-linen/50 px-4 py-2.5 text-xs font-semibold tracking-wide text-ink transition-colors hover:border-revoar-green hover:bg-linen focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-revoar-green"
+            title="Acessar Espaço do Empresário no Nibo"
+            className="rounded-xl border border-champagne/70 bg-ivory px-4 py-2.5 text-xs font-semibold tracking-wide text-revoar-green transition-colors hover:border-revoar-green hover:bg-linen focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-revoar-green"
           >
             Espaço do Empresário
           </a>
@@ -67,7 +63,7 @@ export function Header() {
             href={WHATSAPP_LINKS.geral}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-xl bg-revoar-green px-5 py-2.5 text-xs font-semibold tracking-wide text-paper transition-colors hover:bg-revoar-green-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+            className="rounded-xl bg-revoar-green px-5 py-2.5 text-xs font-semibold tracking-wide text-ivory transition-colors hover:bg-forest focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
           >
             Fale com seu contador
           </a>
@@ -78,7 +74,7 @@ export function Header() {
             href={WHATSAPP_LINKS.geral}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-xl bg-revoar-green px-3.5 py-2 text-xs font-semibold text-paper transition-colors hover:bg-revoar-green-hover"
+            className="rounded-xl bg-revoar-green px-3.5 py-2 text-xs font-semibold text-ivory transition-colors hover:bg-forest"
           >
             WhatsApp
           </a>
@@ -88,7 +84,7 @@ export function Header() {
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
             aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
-            className="flex h-9 w-9 items-center justify-center rounded-xl border border-hairline text-ink transition-colors hover:bg-linen"
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-hairline text-ink transition-colors hover:bg-ivory"
           >
             <svg
               width="18"
@@ -115,18 +111,20 @@ export function Header() {
         </div>
       </div>
 
+      <div aria-hidden="true" className="hairline-champagne" />
+
       {menuOpen && (
         <div
           id="mobile-menu"
-          className="border-t border-hairline bg-paper px-5 py-6 lg:hidden"
+          className="border-b border-hairline bg-ivory px-5 py-6 lg:hidden"
         >
-          <nav aria-label="Menu móvel" className="flex flex-col gap-3">
+          <nav aria-label="Menu móvel" className="flex flex-col gap-2.5">
             {NAV_LINKS.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setMenuOpen(false)}
-                className="rounded-xl border border-hairline/70 px-4 py-3 text-base font-medium text-ink transition-colors hover:bg-linen"
+                className="rounded-xl border border-hairline bg-paper px-4 py-3 text-base font-medium text-ink transition-colors hover:bg-linen"
               >
                 {item.label}
               </Link>
@@ -136,7 +134,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMenuOpen(false)}
-              className="mt-1 rounded-xl border border-hairline bg-linen/60 px-4 py-3 text-center text-sm font-semibold text-ink"
+              className="mt-1 rounded-xl border border-champagne bg-paper px-4 py-3 text-center text-sm font-semibold text-revoar-green"
             >
               Espaço do Empresário (Nibo)
             </a>

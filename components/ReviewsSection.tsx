@@ -1,5 +1,6 @@
 import { GOOGLE_REVIEWS, SITE_CONFIG } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
+import { SectionOpener } from "./SectionOpener";
 
 export function ReviewsSection() {
   return (
@@ -10,12 +11,14 @@ export function ReviewsSection() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col justify-between gap-6 border-b border-hairline pb-10 lg:flex-row lg:items-end">
           <Reveal>
-            <div className="inline-flex items-center gap-2 rounded-lg bg-revoar-gold-soft px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green">
-              <span>Prova social real</span>
-            </div>
-            <h2 className="mt-4 font-display text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-4xl">
-              Nota {SITE_CONFIG.googleRating} no Google com{" "}
-              <span className="tabular-nums">
+            <SectionOpener index="6" label="Prova social real" />
+            <h2 className="mt-4 font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
+              Nota{" "}
+              <span className="font-num text-revoar-green">
+                {SITE_CONFIG.googleRating}
+              </span>{" "}
+              no Google com{" "}
+              <span className="font-num text-revoar-green tabular-nums">
                 {SITE_CONFIG.googleReviewCount}
               </span>{" "}
               avaliações.
@@ -27,7 +30,7 @@ export function ReviewsSection() {
               href={SITE_CONFIG.googleReviewsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-revoar-green px-5 py-3 text-xs font-semibold text-paper transition-colors hover:bg-revoar-green-hover"
+              className="inline-flex items-center gap-2 rounded-xl bg-revoar-green px-5 py-3 text-xs font-semibold text-ivory transition-colors hover:bg-forest"
             >
               <span>Ver todas no Google</span>
               <svg
@@ -70,12 +73,12 @@ export function ReviewsSection() {
                 {GOOGLE_REVIEWS.map((item) => (
                   <article
                     key={`${dupIndex}-${item.id}`}
-                    className="flex w-[300px] shrink-0 flex-col justify-between rounded-2xl border border-hairline bg-linen/55 p-6 transition-colors hover:border-revoar-gold sm:w-[370px] sm:p-7"
+                    className="bg-ivory-veil flex w-[300px] shrink-0 flex-col justify-between rounded-2xl border border-hairline p-6 transition-colors hover:border-champagne sm:w-[370px] sm:p-7"
                   >
                     <div>
                       <div
                         aria-hidden="true"
-                        className="mb-5 h-1 w-10 rounded-md bg-gradient-to-r from-revoar-gold to-revoar-amber"
+                        className="mb-5 h-0.5 w-12 rounded-sm bg-champagne"
                       />
                       <blockquote className="text-sm leading-relaxed text-ink sm:text-base">
                         &ldquo;{item.quote}&rdquo;
@@ -83,10 +86,10 @@ export function ReviewsSection() {
                     </div>
 
                     <footer className="mt-6 border-t border-hairline pt-4">
-                      <p className="font-display text-sm font-bold text-ink">
+                      <p className="font-display text-sm font-semibold text-ink">
                         {item.author}
                       </p>
-                      <p className="mt-0.5 text-xs font-medium text-revoar-green">
+                      <p className="mt-0.5 text-xs font-medium text-old-gold">
                         {item.meta}
                       </p>
                     </footer>

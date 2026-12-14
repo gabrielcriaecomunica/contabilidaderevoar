@@ -3,16 +3,34 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/site-data";
 
-const plusJakarta = localFont({
-  src: "./fonts/plus-jakarta-sans-latin.woff2",
-  weight: "400 800",
-  variable: "--font-plus-jakarta",
+const playfairDisplay = localFont({
+  src: "./fonts/playfair-display-latin.woff2",
+  weight: "500 700",
+  style: "normal",
+  variable: "--font-playfair",
   display: "swap",
 });
 
-const ibmPlex = localFont({
+const playfairDisplayItalic = localFont({
+  src: "./fonts/playfair-display-italic-latin.woff2",
+  weight: "500 700",
+  style: "italic",
+  variable: "--font-playfair-italic",
+  display: "swap",
+});
+
+const dmSerifDisplay = localFont({
+  src: "./fonts/dm-serif-display-latin.woff2",
+  weight: "400",
+  style: "normal",
+  variable: "--font-dm-serif",
+  display: "swap",
+});
+
+const ibmPlexSans = localFont({
   src: "./fonts/ibm-plex-sans-latin.woff2",
   weight: "400 700",
+  style: "normal",
   variable: "--font-ibm-plex",
   display: "swap",
 });
@@ -20,7 +38,8 @@ const ibmPlex = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: "Contabilidade Revoar | Contabilidade Consultiva em Itajaí e Litoral Catarinense",
+    default:
+      "Contabilidade Revoar | Contabilidade Consultiva em Itajaí e Litoral Catarinense",
     template: "%s | Contabilidade Revoar",
   },
   description:
@@ -90,8 +109,11 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="pt-BR" className={`${plusJakarta.variable} ${ibmPlex.variable}`}>
-      <body className="min-h-screen bg-paper text-ink antialiased selection:bg-revoar-gold selection:text-ink">
+    <html
+      lang="pt-BR"
+      className={`${playfairDisplay.variable} ${playfairDisplayItalic.variable} ${dmSerifDisplay.variable} ${ibmPlexSans.variable}`}
+    >
+      <body className="min-h-screen bg-paper text-ink antialiased selection:bg-champagne-light selection:text-forest">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

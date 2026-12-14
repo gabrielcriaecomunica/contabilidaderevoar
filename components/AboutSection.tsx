@@ -1,5 +1,6 @@
 import { SITE_CONFIG, WHATSAPP_LINKS } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
+import { SectionOpener } from "./SectionOpener";
 
 const PILLARS = [
   {
@@ -21,30 +22,32 @@ const PILLARS = [
 
 export function AboutSection() {
   return (
-    <section id="sobre" className="border-b border-hairline bg-linen/45">
+    <section id="sobre" className="border-b border-hairline bg-ivory/75">
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-6">
             <Reveal>
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
-                Sobre a Revoar
-              </p>
-              <h2 className="mt-4 font-display text-3xl font-bold leading-[1.12] tracking-[-0.025em] text-ink sm:text-4xl lg:text-[2.6rem]">
-                Contabilidade que sai do papel e senta na mesa com você.
+              <SectionOpener index="5" label="Sobre a Revoar" />
+              <h2 className="mt-4 font-display text-3xl leading-[1.12] font-semibold tracking-[-0.02em] text-ink sm:text-4xl lg:text-[2.6rem]">
+                Contabilidade que sai do papel e{" "}
+                <span className="font-editorial-italic font-normal text-revoar-green">
+                  senta na mesa
+                </span>{" "}
+                com você.
               </h2>
 
-              <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
+              <blockquote className="mt-7 border-l-2 border-champagne pl-5 font-editorial-italic text-lg leading-relaxed text-revoar-green sm:text-xl">
                 Desde {SITE_CONFIG.foundedYear}, substituímos a contabilidade
                 distante por acompanhamento diário dentro da realidade do
                 empresário catarinense.
-              </p>
+              </blockquote>
 
               <div className="mt-8">
                 <a
                   href={WHATSAPP_LINKS.geral}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 rounded-xl bg-revoar-green px-6 py-4 text-xs font-bold uppercase tracking-[0.12em] text-paper transition-colors hover:bg-revoar-green-hover"
+                  className="inline-flex items-center gap-3 rounded-xl bg-revoar-green px-6 py-4 text-xs font-semibold uppercase tracking-[0.12em] text-ivory transition-colors hover:bg-forest"
                 >
                   <span>Agendar conversa com sócio</span>
                   <svg
@@ -73,9 +76,9 @@ export function AboutSection() {
                   <div className="flex items-center gap-3">
                     <span
                       aria-hidden="true"
-                      className="h-2.5 w-2.5 shrink-0 rounded-sm bg-gradient-to-br from-revoar-gold to-revoar-amber"
+                      className="bg-champagne-gradient h-2.5 w-2.5 shrink-0 rounded-sm"
                     />
-                    <h3 className="font-display text-lg font-bold text-ink sm:text-xl">
+                    <h3 className="font-display text-lg font-semibold text-ink sm:text-xl">
                       {pillar.title}
                     </h3>
                   </div>

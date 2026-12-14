@@ -1,19 +1,22 @@
 import Link from "next/link";
 import { SERVICE_FRONTS } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
+import { SectionOpener } from "./SectionOpener";
 
 export function ServicesIndexSection() {
   return (
-    <section id="servicos" className="border-b border-hairline bg-paper">
+    <section id="servicos" className="border-b border-hairline bg-ivory/65">
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <Reveal>
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-revoar-green">
-                O que a Revoar resolve
-              </p>
-              <h2 className="mt-4 font-display text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-4xl">
-                Menos papelada, mais margem no fim do mês.
+              <SectionOpener index="1" label="O que a Revoar resolve" />
+              <h2 className="mt-4 font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
+                Menos papelada,{" "}
+                <span className="font-editorial-italic font-normal text-revoar-green">
+                  mais margem
+                </span>{" "}
+                no fim do mês.
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-ink-muted sm:text-base">
                 Escolha uma frente ao lado para conversar direto pelo WhatsApp
@@ -21,7 +24,7 @@ export function ServicesIndexSection() {
               </p>
               <Link
                 href="/servicos"
-                className="mt-7 inline-flex items-center gap-3 rounded-xl border border-ink px-5 py-3 text-xs font-semibold uppercase tracking-[0.1em] text-ink transition-colors hover:bg-ink hover:text-paper"
+                className="mt-7 inline-flex items-center gap-3 rounded-xl border border-revoar-green/35 bg-paper px-5 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green transition-colors hover:bg-revoar-green hover:text-ivory"
               >
                 <span>Detalhar todos os serviços</span>
                 <svg
@@ -49,15 +52,15 @@ export function ServicesIndexSection() {
                   href={service.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group grid grid-cols-1 gap-3 rounded-2xl border border-hairline bg-linen/35 p-6 transition-colors hover:border-revoar-green/40 hover:bg-linen sm:grid-cols-12 sm:items-center sm:gap-5"
+                  className="group grid grid-cols-1 gap-3 rounded-2xl border border-hairline bg-paper p-6 transition-colors hover:border-champagne hover:bg-ivory sm:grid-cols-12 sm:items-center sm:gap-5"
                 >
                   <div className="sm:col-span-1">
-                    <span className="inline-block rounded-lg bg-revoar-gold-soft px-2.5 py-1 text-xs font-bold tracking-wider text-revoar-green tabular-nums">
+                    <span className="font-num text-xl text-old-gold tabular-nums">
                       {service.code}
                     </span>
                   </div>
                   <div className="sm:col-span-4">
-                    <h3 className="font-display text-lg font-bold text-ink transition-colors group-hover:text-revoar-green sm:text-xl">
+                    <h3 className="font-display text-lg font-semibold text-ink transition-colors group-hover:text-revoar-green sm:text-xl">
                       {service.title}
                     </h3>
                   </div>
@@ -66,7 +69,7 @@ export function ServicesIndexSection() {
                       {service.summary}
                     </p>
                   </div>
-                  <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.1em] text-revoar-green sm:col-span-2 sm:justify-end">
+                  <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-revoar-green sm:col-span-2 sm:justify-end">
                     <span>Falar</span>
                     <svg
                       width="13"
