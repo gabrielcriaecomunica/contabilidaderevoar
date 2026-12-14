@@ -9,7 +9,7 @@ export function FooterCtaSection() {
       id="contato"
       className="bg-forest-diagonal relative overflow-hidden pb-16 text-ivory lg:pb-0"
     >
-      <RevoarWatermark className="absolute -right-14 -bottom-12 h-96 w-96 text-champagne/[0.04]" />
+      <RevoarWatermark className="absolute -right-14 -bottom-12 h-96 w-96 opacity-[0.07]" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
         <div className="grid grid-cols-1 gap-10 rounded-3xl border border-champagne/30 bg-ivory/[0.04] p-8 sm:p-12 lg:grid-cols-12 lg:items-center">

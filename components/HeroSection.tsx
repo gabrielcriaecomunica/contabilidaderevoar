@@ -25,7 +25,7 @@ const HERO_INDICATORS = [
 export function HeroSection() {
   return (
     <section className="bg-forest-diagonal relative overflow-hidden border-b border-forest text-ivory">
-      <RevoarWatermark className="absolute -bottom-24 -left-16 h-[26rem] w-[26rem] text-champagne/[0.05]" />
+      <RevoarWatermark className="absolute -bottom-24 -left-16 h-[26rem] w-[26rem] opacity-[0.07]" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 pt-12 pb-12 sm:px-8 sm:pt-16 sm:pb-14 lg:px-12 lg:pt-20 lg:pb-16">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-14">

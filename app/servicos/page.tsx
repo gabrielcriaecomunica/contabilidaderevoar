@@ -118,7 +118,7 @@ export default function ServicesPage() {
         </section>
 
         <section className="bg-forest-diagonal relative overflow-hidden text-ivory">
-          <RevoarWatermark className="absolute -right-12 -bottom-12 h-72 w-72 text-champagne/[0.05]" />
+          <RevoarWatermark className="absolute -right-12 -bottom-12 h-72 w-72 opacity-[0.07]" />
 
           <div className="relative z-10 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-12">
             <div className="grid grid-cols-1 gap-8 rounded-3xl border border-champagne/30 bg-ivory/[0.04] p-8 sm:p-12 lg:grid-cols-12 lg:items-center">

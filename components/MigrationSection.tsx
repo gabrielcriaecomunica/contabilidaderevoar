@@ -8,7 +8,7 @@ export function MigrationSection() {
       id="migracao"
       className="bg-forest-diagonal relative overflow-hidden border-b border-forest text-ivory"
     >
-      <RevoarWatermark className="absolute -right-12 -bottom-16 h-80 w-80 text-champagne/[0.05]" />
+      <RevoarWatermark className="absolute -right-12 -bottom-16 h-80 w-80 opacity-[0.07]" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-end lg:gap-16">
