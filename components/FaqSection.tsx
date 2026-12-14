@@ -14,7 +14,7 @@ export function FaqSection() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <Reveal>
-              <SectionOpener index="7" label="Dúvidas comuns" />
+              <SectionOpener index="8" label="Dúvidas comuns" />
               <h2 className="mt-4 font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
                 Perguntas antes de abrir ou{" "}
                 <span className="font-editorial-italic font-normal text-revoar-green">

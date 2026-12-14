@@ -27,7 +27,7 @@ export function AboutSection() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-6">
             <Reveal>
-              <SectionOpener index="5" label="Sobre a Revoar" />
+              <SectionOpener index="6" label="Sobre a Revoar" />
               <h2 className="mt-4 font-display text-3xl leading-[1.12] font-semibold tracking-[-0.02em] text-ink sm:text-4xl lg:text-[2.6rem]">
                 Contabilidade que sai do papel e{" "}
                 <span className="font-editorial-italic font-normal text-revoar-green">

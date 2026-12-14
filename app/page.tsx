@@ -1,4 +1,5 @@
 import { AboutSection } from "@/components/AboutSection";
+import { AdvisoryPreviewSection } from "@/components/AdvisoryPreviewSection";
 import { FaqSection } from "@/components/FaqSection";
 import { FloatingWhatsapp } from "@/components/FloatingWhatsapp";
 import { FooterCtaSection } from "@/components/FooterCtaSection";
@@ -17,6 +18,7 @@ export default function HomePage() {
       <main>
         <HeroSection />
         <ServicesIndexSection />
+        <AdvisoryPreviewSection />
         <MigrationSection />
         <ProcessSection />
         <RegionalSection />

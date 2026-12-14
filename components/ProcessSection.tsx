@@ -9,7 +9,7 @@ export function ProcessSection() {
         <Reveal>
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
-              <SectionOpener index="3" label="Como funciona" />
+              <SectionOpener index="4" label="Como funciona" />
               <h2 className="mt-4 font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
                 Do primeiro contato à operação em{" "}
                 <span className="font-editorial-italic font-normal text-revoar-green">

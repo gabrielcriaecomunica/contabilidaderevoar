@@ -15,7 +15,7 @@ export function MigrationSection() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-end lg:gap-16">
           <div className="lg:col-span-6">
             <Reveal>
-              <SectionOpener index="2" label="Troca de contador" dark />
+              <SectionOpener index="3" label="Troca de contador" dark />
               <h2 className="mt-4 font-display text-3xl leading-[1.12] font-semibold tracking-[-0.02em] text-ivory sm:text-4xl lg:text-[2.65rem]">
                 Você não precisa cobrar nada do seu{" "}
                 <span className="font-editorial-italic font-normal text-champagne-light">
