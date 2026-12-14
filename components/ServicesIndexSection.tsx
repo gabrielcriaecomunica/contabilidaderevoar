@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { SERVICE_FRONTS } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
-import { SectionOpener } from "./SectionOpener";
 
 export function ServicesIndexSection() {
   return (
@@ -10,8 +9,7 @@ export function ServicesIndexSection() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <Reveal>
-              <SectionOpener index="1" label="O que a Revoar resolve" />
-              <h2 className="mt-4 font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
+              <h2 className="font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
                 Menos papelada,{" "}
                 <span className="font-editorial-italic font-normal text-revoar-green">
                   mais margem

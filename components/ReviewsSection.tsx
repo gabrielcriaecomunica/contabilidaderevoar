@@ -1,6 +1,5 @@
 import { GOOGLE_REVIEWS, SITE_CONFIG } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
-import { SectionOpener } from "./SectionOpener";
 
 export function ReviewsSection() {
   return (
@@ -11,8 +10,7 @@ export function ReviewsSection() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col justify-between gap-6 border-b border-hairline pb-10 lg:flex-row lg:items-end">
           <Reveal>
-            <SectionOpener index="7" label="Prova social real" />
-            <h2 className="mt-4 font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
               Nota{" "}
               <span className="font-num text-revoar-green">
                 {SITE_CONFIG.googleRating}

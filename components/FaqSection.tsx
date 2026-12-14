@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { FAQ_ITEMS } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
-import { SectionOpener } from "./SectionOpener";
 
 export function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -14,8 +13,7 @@ export function FaqSection() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <Reveal>
-              <SectionOpener index="8" label="Dúvidas comuns" />
-              <h2 className="mt-4 font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
+              <h2 className="font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
                 Perguntas antes de abrir ou{" "}
                 <span className="font-editorial-italic font-normal text-revoar-green">
                   migrar sua empresa.
