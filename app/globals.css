@@ -93,14 +93,35 @@
 /* Transição fluida de entrada no scroll */
 .reveal-item {
   opacity: 0;
-  transform: translateY(10px);
-  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translate3d(0, 18px, 0);
+  will-change: opacity, transform;
+  transition: opacity 0.72s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.72s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .reveal-item[data-visible="true"] {
   opacity: 1;
-  transform: translateY(0);
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+@keyframes hero-settle {
+  from {
+    opacity: 0.88;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-enter {
+  animation: hero-settle 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-enter-delay {
+  animation: hero-settle 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
 }
 
 /* Carrossel contínuo horizontal para avaliações reais */
@@ -132,6 +153,10 @@
     opacity: 1;
     transform: none;
     transition: none;
+  }
+  .hero-enter,
+  .hero-enter-delay {
+    animation: none;
   }
   .reviews-marquee-track {
     animation: none;

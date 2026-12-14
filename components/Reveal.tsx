@@ -21,20 +21,50 @@ export function Reveal({ children, className = "", delayMs = 0 }: RevealProps) {
       return;
     }
 
+    const revealIfInOrAboveView = () => {
+      const rect = node.getBoundingClientRect();
+      if (rect.top <= window.innerHeight + 60) {
+        setVisible(true);
+        return true;
+      }
+      return false;
+    };
+
+    const rafId = window.requestAnimationFrame(() => {
+      if (revealIfInOrAboveView()) return;
+    });
+
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting) {
+          if (
+            entry.isIntersecting ||
+            entry.boundingClientRect.top <= window.innerHeight + 60
+          ) {
             setVisible(true);
             observer.disconnect();
+            window.removeEventListener("scroll", onScroll);
           }
         }
       },
-      { threshold: 0.01, rootMargin: "0px 0px 80px 0px" }
+      { threshold: 0.01, rootMargin: "0px 0px 60px 0px" }
     );
 
+    const onScroll = () => {
+      if (revealIfInOrAboveView()) {
+        observer.disconnect();
+        window.removeEventListener("scroll", onScroll);
+      }
+    };
+
     observer.observe(node);
-    return () => observer.disconnect();
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      observer.disconnect();
+      window.removeEventListener("scroll", onScroll);
+    };
   }, []);
 
   return (

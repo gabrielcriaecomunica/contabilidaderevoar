@@ -29,42 +29,41 @@ export function FaqSection() {
               const buttonId = `faq-button-${idx}`;
 
               return (
-                <div
-                  key={item.question}
-                  className="rounded-2xl border border-hairline bg-paper px-6 transition-colors hover:border-champagne"
-                >
-                  <h3>
-                    <button
-                      id={buttonId}
-                      type="button"
-                      aria-expanded={isOpen}
-                      aria-controls={panelId}
-                      onClick={() => setOpenIndex(isOpen ? null : idx)}
-                      className="flex w-full items-center justify-between gap-6 py-5 text-left transition-colors hover:text-revoar-green focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-revoar-green"
-                    >
-                      <span className="font-display text-base font-semibold text-ink sm:text-lg">
-                        {item.question}
-                      </span>
-                      <span
-                        aria-hidden="true"
-                        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-champagne/60 bg-ivory text-base font-semibold text-old-gold tabular-nums"
+                <Reveal key={item.question} delayMs={idx * 55}>
+                  <div className="rounded-2xl border border-hairline bg-paper px-6 transition-colors duration-300 hover:border-champagne">
+                    <h3>
+                      <button
+                        id={buttonId}
+                        type="button"
+                        aria-expanded={isOpen}
+                        aria-controls={panelId}
+                        onClick={() => setOpenIndex(isOpen ? null : idx)}
+                        className="flex w-full items-center justify-between gap-6 py-5 text-left transition-colors hover:text-revoar-green focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-revoar-green"
                       >
-                        {isOpen ? "-" : "+"}
-                      </span>
-                    </button>
-                  </h3>
+                        <span className="font-display text-base font-semibold text-ink sm:text-lg">
+                          {item.question}
+                        </span>
+                        <span
+                          aria-hidden="true"
+                          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-champagne/60 bg-ivory text-base font-semibold text-old-gold tabular-nums transition-transform duration-300"
+                        >
+                          {isOpen ? "-" : "+"}
+                        </span>
+                      </button>
+                    </h3>
 
-                  {isOpen && (
-                    <div
-                      id={panelId}
-                      role="region"
-                      aria-labelledby={buttonId}
-                      className="pb-5 pr-8 text-sm leading-relaxed text-ink-muted sm:text-base"
-                    >
-                      {item.answer}
-                    </div>
-                  )}
-                </div>
+                    {isOpen && (
+                      <div
+                        id={panelId}
+                        role="region"
+                        aria-labelledby={buttonId}
+                        className="pb-5 pr-8 text-sm leading-relaxed text-ink-muted sm:text-base"
+                      >
+                        {item.answer}
+                      </div>
+                    )}
+                  </div>
+                </Reveal>
               );
             })}
           </div>

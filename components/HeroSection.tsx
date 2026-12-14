@@ -86,13 +86,13 @@ export function HeroSection() {
             </div>
           </div>
 
-          <div className="lg:col-span-5">
+          <div className="hero-enter lg:col-span-5">
             <QuickContactWidget />
           </div>
         </div>
 
         {/* Indicadores no padrão do manual sobre Verde Floresta */}
-        <div className="mt-14 grid grid-cols-2 gap-6 border-t border-ivory/15 pt-8 sm:grid-cols-4 sm:gap-8">
+        <div className="hero-enter-delay mt-14 grid grid-cols-2 gap-6 border-t border-ivory/15 pt-8 sm:grid-cols-4 sm:gap-8">
           {HERO_INDICATORS.map((item) => (
             <div key={item.value} className="pt-1">
               <div

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { SITE_CONFIG, WHATSAPP_LINKS } from "@/lib/site-data";
+import { Reveal } from "./Reveal";
 import { RevoarWatermark } from "./RevoarWatermark";
 
 export function FooterCtaSection() {
@@ -12,51 +13,53 @@ export function FooterCtaSection() {
       <RevoarWatermark className="absolute -right-14 -bottom-12 h-96 w-96 opacity-[0.07]" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
-        <div className="grid grid-cols-1 gap-10 rounded-3xl border border-champagne/30 bg-ivory/[0.04] p-8 sm:p-12 lg:grid-cols-12 lg:items-center">
-          <div className="lg:col-span-8">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-champagne">
-              Próximo passo
-            </p>
-            <h2 className="mt-4 font-display text-3xl leading-[1.12] font-semibold tracking-[-0.02em] text-ivory sm:text-4xl lg:text-5xl">
-              Pronto para ter uma contabilidade que{" "}
-              <span className="font-editorial-italic font-normal text-champagne-light">
-                anda junto
-              </span>{" "}
-              com a sua empresa?
-            </h2>
-          </div>
+        <Reveal>
+          <div className="grid grid-cols-1 gap-10 rounded-3xl border border-champagne/30 bg-ivory/[0.04] p-8 sm:p-12 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-8">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-champagne">
+                Próximo passo
+              </p>
+              <h2 className="mt-4 font-display text-3xl leading-[1.12] font-semibold tracking-[-0.02em] text-ivory sm:text-4xl lg:text-5xl">
+                Pronto para ter uma contabilidade que{" "}
+                <span className="font-editorial-italic font-normal text-champagne-light">
+                  anda junto
+                </span>{" "}
+                com a sua empresa?
+              </h2>
+            </div>
 
-          <div className="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end">
-            <a
-              href={WHATSAPP_LINKS.geral}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-champagne-gradient inline-flex items-center gap-3 rounded-xl px-7 py-4 text-sm font-bold text-forest transition-opacity hover:opacity-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory"
-            >
-              <span>Falar com seu contador</span>
-              <svg
-                width="15"
-                height="15"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-                className="shrink-0"
+            <div className="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end">
+              <a
+                href={WHATSAPP_LINKS.geral}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-champagne-gradient inline-flex items-center gap-3 rounded-xl px-7 py-4 text-sm font-bold text-forest transition-opacity hover:opacity-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory"
               >
-                <path
-                  d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                />
-              </svg>
-            </a>
-            <a
-              href={`mailto:${SITE_CONFIG.email}`}
-              className="text-sm text-ivory/75 underline decoration-champagne/35 underline-offset-4 transition-colors hover:text-ivory"
-            >
-              {SITE_CONFIG.email}
-            </a>
+                <span>Falar com seu contador</span>
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  aria-hidden="true"
+                  className="shrink-0"
+                >
+                  <path
+                    d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                  />
+                </svg>
+              </a>
+              <a
+                href={`mailto:${SITE_CONFIG.email}`}
+                className="text-sm text-ivory/75 underline decoration-champagne/35 underline-offset-4 transition-colors hover:text-ivory"
+              >
+                {SITE_CONFIG.email}
+              </a>
+            </div>
           </div>
-        </div>
+        </Reveal>
 
         <div className="grid grid-cols-1 gap-10 pt-14 md:grid-cols-12">
           <div className="md:col-span-5">
