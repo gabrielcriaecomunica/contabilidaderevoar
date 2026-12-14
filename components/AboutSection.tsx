@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { WHATSAPP_LINKS } from "@/lib/site-data";
 import { Reveal } from "./Reveal";
 
@@ -23,7 +24,7 @@ export function AboutSection() {
   return (
     <section id="sobre" className="border-b border-hairline bg-ivory/75">
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
           <div className="lg:col-span-6">
             <Reveal>
               <h2 className="font-display text-3xl leading-[1.12] font-semibold tracking-[-0.02em] text-ink sm:text-4xl lg:text-[2.6rem]">
@@ -34,7 +35,7 @@ export function AboutSection() {
                 com você.
               </h2>
 
-              <div className="mt-8">
+              <div className="mt-6">
                 <a
                   href={WHATSAPP_LINKS.geral}
                   target="_blank"
@@ -57,6 +58,16 @@ export function AboutSection() {
                     />
                   </svg>
                 </a>
+              </div>
+
+              <div className="mt-8 overflow-hidden rounded-2xl border border-hairline bg-paper">
+                <Image
+                  src="/images/mesa-consultiva.jpg"
+                  alt="Mesa executiva de reunião com notebook, caderno em marfim, caneta verde com detalhe champanhe e café"
+                  width={1376}
+                  height={768}
+                  className="aspect-[16/9] w-full object-cover"
+                />
               </div>
             </Reveal>
           </div>
