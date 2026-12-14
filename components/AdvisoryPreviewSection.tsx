@@ -71,14 +71,14 @@ export function AdvisoryPreviewSection() {
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-12">
         <Reveal>
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-            <div className="max-w-2xl">
-              <h2 className="font-display text-3xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-4xl">
+            <div className="min-w-0">
+              <h2 className="font-display text-2xl leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-3xl lg:whitespace-nowrap lg:text-[2.05rem] xl:text-4xl">
                 Números claros para{" "}
                 <span className="font-editorial-italic font-normal text-revoar-green">
                   decidir com segurança.
                 </span>
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
                 Em vez de guias soltas por e-mail, você enxerga composição de
                 impostos, Fator R, faturamento e prazos no mesmo padrão visual.
               </p>
@@ -88,7 +88,7 @@ export function AdvisoryPreviewSection() {
               href={WHATSAPP_LINKS.consultiva}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 self-start rounded-xl border border-revoar-green/35 bg-ivory px-5 py-3 text-xs font-semibold tracking-wide text-revoar-green transition-colors hover:bg-revoar-green hover:text-ivory lg:self-auto"
+              className="inline-flex shrink-0 items-center gap-2.5 self-start rounded-xl border border-revoar-green/35 bg-ivory px-5 py-3 text-xs font-semibold tracking-wide whitespace-nowrap text-revoar-green transition-colors hover:bg-revoar-green hover:text-ivory lg:self-auto"
             >
               <span>Quero esse acompanhamento</span>
               <svg
