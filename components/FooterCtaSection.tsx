@@ -90,6 +90,8 @@ export function FooterCtaSection() {
               <li>
                 <a
                   href={SITE_CONFIG.niboUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   title={
                     SITE_CONFIG.niboUrlIsPlaceholder
                       ? "[INSERIR URL DO ESPAÇO DO EMPRESÁRIO NO NIBO]"

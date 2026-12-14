@@ -52,6 +52,8 @@ export function Header() {
         <div className="hidden items-center gap-3 lg:flex">
           <a
             href={SITE_CONFIG.niboUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             title={
               SITE_CONFIG.niboUrlIsPlaceholder
                 ? "[INSERIR URL DO ESPAÇO DO EMPRESÁRIO NO NIBO]"
@@ -131,6 +133,8 @@ export function Header() {
             ))}
             <a
               href={SITE_CONFIG.niboUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setMenuOpen(false)}
               className="mt-1 rounded-xl border border-hairline bg-linen/60 px-4 py-3 text-center text-sm font-semibold text-ink"
             >
