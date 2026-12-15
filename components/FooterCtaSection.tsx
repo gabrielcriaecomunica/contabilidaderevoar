@@ -125,7 +125,17 @@ export function FooterCtaSection() {
                   href={SITE_CONFIG.phoneHref}
                   className="tabular-nums hover:text-ivory"
                 >
-                  Telefone: {SITE_CONFIG.phoneDisplay}
+                  Fale com o escritório: {SITE_CONFIG.phoneDisplay}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={WHATSAPP_LINKS.geral}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="tabular-nums hover:text-ivory"
+                >
+                  Fale com o Contador: {SITE_CONFIG.accountantPhoneDisplay}
                 </a>
               </li>
               <li className="flex flex-wrap gap-x-4 gap-y-2 pt-2 text-xs text-ivory/70">

@@ -6,6 +6,7 @@ export const SITE_CONFIG = {
   url: "https://www.contabilidaderevoar.com.br",
   phoneDisplay: "(47) 9 9923-5465",
   phoneHref: "tel:+5547999235465",
+  accountantPhoneDisplay: "(47) 9 9134-0911",
   whatsappNumber: "5547991340911",
   email: "rafael@contabilidaderevoar.com.br",
   niboUrl: "https://passport.nibo.com.br/Account/Login",
