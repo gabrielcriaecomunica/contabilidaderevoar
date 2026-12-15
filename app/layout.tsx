@@ -103,7 +103,6 @@ export default function RootLayout({
     ],
     sameAs: [
       SITE_CONFIG.social.instagram.url,
-      SITE_CONFIG.social.instagramPersonal.url,
       SITE_CONFIG.social.linkedin.url,
       SITE_CONFIG.social.facebook.url,
     ],

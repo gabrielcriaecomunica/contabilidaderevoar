@@ -136,14 +136,6 @@ export function FooterCtaSection() {
                   Instagram {SITE_CONFIG.social.instagram.label}
                 </a>
                 <a
-                  href={SITE_CONFIG.social.instagramPersonal.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-ivory"
-                >
-                  Instagram {SITE_CONFIG.social.instagramPersonal.label}
-                </a>
-                <a
                   href={SITE_CONFIG.social.linkedin.url}
                   target="_blank"
                   rel="noopener noreferrer"

@@ -16,10 +16,6 @@ export const SITE_CONFIG = {
   regionSummary: "Itajaí e Litoral Catarinense, SC",
   social: {
     instagram: {
-      label: "@contabilidaderevoar",
-      url: "https://www.instagram.com/contabilidaderevoar",
-    },
-    instagramPersonal: {
       label: "@rafaelrevoar",
       url: "https://www.instagram.com/rafaelrevoar",
     },
