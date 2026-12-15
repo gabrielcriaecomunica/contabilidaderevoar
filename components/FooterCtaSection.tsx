@@ -28,35 +28,37 @@ export function FooterCtaSection() {
               </h2>
             </div>
 
-            <div className="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end">
-              <a
-                href={WHATSAPP_LINKS.geral}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-champagne-gradient inline-flex items-center gap-3 rounded-xl px-7 py-4 text-sm font-bold text-forest transition-opacity hover:opacity-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory"
-              >
-                <span>Falar com seu contador</span>
-                <svg
-                  width="15"
-                  height="15"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  aria-hidden="true"
-                  className="shrink-0"
+            <div className="flex lg:col-span-4 lg:justify-end">
+              <div className="flex flex-col items-center gap-3.5">
+                <a
+                  href={WHATSAPP_LINKS.geral}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-champagne-gradient inline-flex items-center gap-3 rounded-xl px-7 py-4 text-sm font-bold text-forest transition-opacity hover:opacity-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory"
                 >
-                  <path
-                    d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                  />
-                </svg>
-              </a>
-              <a
-                href={`mailto:${SITE_CONFIG.email}`}
-                className="text-sm text-ivory/75 underline decoration-champagne/35 underline-offset-4 transition-colors hover:text-ivory"
-              >
-                {SITE_CONFIG.email}
-              </a>
+                  <span>Falar com seu contador</span>
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    aria-hidden="true"
+                    className="shrink-0"
+                  >
+                    <path
+                      d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href={`mailto:${SITE_CONFIG.email}`}
+                  className="text-center text-sm text-ivory/75 underline decoration-champagne/35 underline-offset-4 transition-colors hover:text-ivory"
+                >
+                  {SITE_CONFIG.email}
+                </a>
+              </div>
             </div>
           </div>
         </Reveal>
