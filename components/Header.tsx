@@ -138,17 +138,12 @@ export function Header() {
             >
               Espaço do Empresário (App)
             </a>
-            <div className="flex flex-col gap-1 pt-2 text-sm font-medium text-ivory/75 tabular-nums">
-              <a href={SITE_CONFIG.phoneHref} className="hover:text-ivory">
-                WhatsApp: {SITE_CONFIG.phoneDisplay}
-              </a>
-              <a
-                href={SITE_CONFIG.secondaryPhoneHref}
-                className="hover:text-ivory"
-              >
-                Telefone: {SITE_CONFIG.secondaryPhoneDisplay}
-              </a>
-            </div>
+            <a
+              href={SITE_CONFIG.phoneHref}
+              className="pt-2 text-sm font-medium text-ivory/75 tabular-nums hover:text-ivory"
+            >
+              WhatsApp e telefone: {SITE_CONFIG.phoneDisplay}
+            </a>
           </nav>
         </div>
       )}
