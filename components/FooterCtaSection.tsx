@@ -125,7 +125,7 @@ export function FooterCtaSection() {
                   href={SITE_CONFIG.phoneHref}
                   className="tabular-nums hover:text-ivory"
                 >
-                  WhatsApp e telefone: {SITE_CONFIG.phoneDisplay}
+                  Telefone: {SITE_CONFIG.phoneDisplay}
                 </a>
               </li>
               <li className="flex flex-wrap gap-x-4 gap-y-2 pt-2 text-xs text-ivory/70">

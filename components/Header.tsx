@@ -142,7 +142,7 @@ export function Header() {
               href={SITE_CONFIG.phoneHref}
               className="pt-2 text-sm font-medium text-ivory/75 tabular-nums hover:text-ivory"
             >
-              WhatsApp e telefone: {SITE_CONFIG.phoneDisplay}
+              Telefone: {SITE_CONFIG.phoneDisplay}
             </a>
           </nav>
         </div>
