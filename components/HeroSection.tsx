@@ -30,17 +30,6 @@ export function HeroSection() {
       <div className="relative z-10 mx-auto max-w-7xl px-5 pt-12 pb-12 sm:px-8 sm:pt-16 sm:pb-14 lg:px-12 lg:pt-20 lg:pb-16">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-14">
           <div className="lg:col-span-7">
-            <div className="mb-7 inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-champagne/45 bg-ivory/[0.06] px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-champagne-light">
-              <span>
-                {SITE_CONFIG.googleRating} no Google (
-                {SITE_CONFIG.googleReviewCount})
-              </span>
-              <span aria-hidden="true" className="text-champagne">
-                ·
-              </span>
-              <span className="text-ivory">Litoral Catarinense</span>
-            </div>
-
             <h1 className="font-display text-4xl leading-[1.08] font-semibold tracking-[-0.02em] text-ivory sm:text-5xl lg:text-[3.5rem]">
               Contabilidade consultiva que atua{" "}
               <span className="font-editorial-italic font-normal text-champagne-light">
