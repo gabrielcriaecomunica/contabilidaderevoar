@@ -54,12 +54,9 @@ export function QuickContactWidget() {
       />
 
       <div className="p-7 sm:p-9">
-        <div className="flex items-center justify-between border-b border-hairline pb-4">
+        <div className="border-b border-hairline pb-4">
           <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-old-gold">
             Atendimento direto
-          </span>
-          <span className="text-xs font-medium text-ink-muted tabular-nums">
-            {SITE_CONFIG.phoneDisplay}
           </span>
         </div>
 
