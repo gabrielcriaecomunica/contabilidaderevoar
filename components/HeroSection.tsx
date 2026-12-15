@@ -18,7 +18,7 @@ const HERO_INDICATORS = [
   },
   {
     value: "App próprio",
-    description: "Espaço do Empresário integrado à rotina",
+    description: "Área do Cliente integrada à rotina",
   },
 ] as const;
 

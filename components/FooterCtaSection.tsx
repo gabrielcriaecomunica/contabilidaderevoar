@@ -104,10 +104,10 @@ export function FooterCtaSection() {
                   href={SITE_CONFIG.niboUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  title="Acessar Espaço do Empresário no aplicativo próprio"
+                  title="Acessar Área do Cliente no aplicativo próprio"
                   className="hover:text-ivory"
                 >
-                  Espaço do Empresário (App)
+                  Área do Cliente (App)
                 </a>
               </li>
             </ul>

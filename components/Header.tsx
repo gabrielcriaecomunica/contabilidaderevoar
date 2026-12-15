@@ -54,10 +54,10 @@ export function Header() {
             href={SITE_CONFIG.niboUrl}
             target="_blank"
             rel="noopener noreferrer"
-            title="Acessar Espaço do Empresário no aplicativo próprio"
+            title="Acessar Área do Cliente no aplicativo próprio"
             className="rounded-xl border border-champagne/55 bg-ivory/[0.06] px-4 py-2.5 text-xs font-semibold tracking-wide text-champagne-light transition-colors hover:border-champagne hover:bg-ivory/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne"
           >
-            Espaço do Empresário
+            Área do Cliente
           </a>
           <a
             href={WHATSAPP_LINKS.geral}
@@ -136,7 +136,7 @@ export function Header() {
               onClick={() => setMenuOpen(false)}
               className="mt-1 rounded-xl border border-champagne/60 bg-ivory/[0.06] px-4 py-3 text-center text-sm font-semibold text-champagne-light"
             >
-              Espaço do Empresário (App)
+              Área do Cliente (App)
             </a>
             <a
               href={SITE_CONFIG.phoneHref}

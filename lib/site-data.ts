@@ -241,7 +241,7 @@ export const FAQ_ITEMS = [
   {
     question: "Como acompanho guias, documentos e números no dia a dia?",
     answer:
-      "Todos os clientes têm acesso ao Espaço do Empresário pelo nosso aplicativo próprio. Por lá você consulta impostos, documentos contábeis, folha e informações financeiras de forma organizada, junto com o apoio direto da nossa equipe.",
+      "Todos os clientes têm acesso à Área do Cliente pelo nosso aplicativo próprio. Por lá você consulta impostos, documentos contábeis, folha e informações financeiras de forma organizada, junto com o apoio direto da nossa equipe.",
   },
   {
     question: "Vocês também cuidam da abertura do primeiro CNPJ?",
