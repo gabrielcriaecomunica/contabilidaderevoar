@@ -6,6 +6,8 @@ export const SITE_CONFIG = {
   url: "https://www.contabilidaderevoar.com.br",
   phoneDisplay: "(47) 9 9134-0911",
   phoneHref: "tel:+5547991340911",
+  secondaryPhoneDisplay: "(47) 9 9923-5465",
+  secondaryPhoneHref: "tel:+5547999235465",
   whatsappNumber: "5547991340911",
   email: "rafael@contabilidaderevoar.com.br",
   niboUrl: "https://passport.nibo.com.br/Account/Login",
@@ -18,6 +20,10 @@ export const SITE_CONFIG = {
     instagram: {
       label: "@contabilidaderevoar",
       url: "https://www.instagram.com/contabilidaderevoar",
+    },
+    instagramPersonal: {
+      label: "@rafaelrevoar",
+      url: "https://www.instagram.com/rafaelrevoar",
     },
     linkedin: {
       label: "contabilidaderevoar",
@@ -87,7 +93,7 @@ export const SERVICE_FRONTS: ServiceFront[] = [
     forWho:
       "Negócios em crescimento onde o faturamento sobe, mas falta visão real de quanto sobra no caixa.",
     deliverables: [
-      "Organização do fluxo de caixa e conciliação financeira no Nibo",
+      "Organização do fluxo de caixa e conciliação financeira no aplicativo próprio",
       "Acompanhamento de margem, despesas fixas e ponto de equilíbrio",
       "Apoio direto para separar finanças da empresa e dos sócios",
     ],
@@ -241,7 +247,7 @@ export const FAQ_ITEMS = [
   {
     question: "Como acompanho guias, documentos e números no dia a dia?",
     answer:
-      "Todos os clientes têm acesso ao Espaço do Empresário no sistema Nibo. Por lá você consulta impostos, documentos contábeis, folha e informações financeiras de forma organizada, junto com o apoio direto da nossa equipe.",
+      "Todos os clientes têm acesso ao Espaço do Empresário pelo nosso aplicativo próprio. Por lá você consulta impostos, documentos contábeis, folha e informações financeiras de forma organizada, junto com o apoio direto da nossa equipe.",
   },
   {
     question: "Vocês também cuidam da abertura do primeiro CNPJ?",

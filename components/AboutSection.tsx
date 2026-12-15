@@ -14,9 +14,9 @@ const PILLARS = [
       "Acompanhamos mudanças fiscais todos os dias para proteger o caixa da sua empresa.",
   },
   {
-    title: "Tecnologia aplicada no Nibo",
+    title: "Aplicativo próprio para sua rotina",
     description:
-      "Documentos, guias e indicadores organizados no Espaço do Empresário para consulta imediata.",
+      "Documentos, guias e indicadores organizados no nosso aplicativo para consulta imediata.",
   },
 ] as const;
 

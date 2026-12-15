@@ -104,10 +104,10 @@ export function FooterCtaSection() {
                   href={SITE_CONFIG.niboUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  title="Acessar Espaço do Empresário no Nibo"
+                  title="Acessar Espaço do Empresário no aplicativo próprio"
                   className="hover:text-ivory"
                 >
-                  Espaço do Empresário (Nibo)
+                  Espaço do Empresário (App)
                 </a>
               </li>
             </ul>
@@ -123,7 +123,15 @@ export function FooterCtaSection() {
                   href={SITE_CONFIG.phoneHref}
                   className="tabular-nums hover:text-ivory"
                 >
-                  WhatsApp e telefone: {SITE_CONFIG.phoneDisplay}
+                  WhatsApp: {SITE_CONFIG.phoneDisplay}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={SITE_CONFIG.secondaryPhoneHref}
+                  className="tabular-nums hover:text-ivory"
+                >
+                  Telefone: {SITE_CONFIG.secondaryPhoneDisplay}
                 </a>
               </li>
               <li className="flex flex-wrap gap-x-4 gap-y-2 pt-2 text-xs text-ivory/70">
@@ -134,6 +142,14 @@ export function FooterCtaSection() {
                   className="hover:text-ivory"
                 >
                   Instagram {SITE_CONFIG.social.instagram.label}
+                </a>
+                <a
+                  href={SITE_CONFIG.social.instagramPersonal.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-ivory"
+                >
+                  Instagram {SITE_CONFIG.social.instagramPersonal.label}
                 </a>
                 <a
                   href={SITE_CONFIG.social.linkedin.url}

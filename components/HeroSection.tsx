@@ -9,7 +9,7 @@ const HERO_INDICATORS = [
     description: "escritório fundado no Litoral Catarinense",
   },
   {
-    value: `${SITE_CONFIG.googleRating} / 5`,
+    value: `${SITE_CONFIG.googleRating} / 5,0`,
     description: `${SITE_CONFIG.googleReviewCount} avaliações reais no Google`,
   },
   {
@@ -17,7 +17,7 @@ const HERO_INDICATORS = [
     description: "atendimento de Itajaí a Florianópolis",
   },
   {
-    value: "Nibo",
+    value: "App próprio",
     description: "Espaço do Empresário integrado à rotina",
   },
 ] as const;

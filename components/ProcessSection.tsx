@@ -146,7 +146,7 @@ export function ProcessSection() {
                     )}
                     {idx === 2 && (
                       <span>
-                        Espaço do Empresário no Nibo + consultoria diária
+                        Aplicativo próprio + consultoria diária
                       </span>
                     )}
                   </div>

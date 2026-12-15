@@ -4,8 +4,7 @@ import { FloatingWhatsapp } from "@/components/FloatingWhatsapp";
 import { FooterCtaSection } from "@/components/FooterCtaSection";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
-import { RevoarWatermark } from "@/components/RevoarWatermark";
-import { SERVICE_FRONTS, WHATSAPP_LINKS } from "@/lib/site-data";
+import { SERVICE_FRONTS } from "@/lib/site-data";
 
 export const metadata: Metadata = {
   title: "Serviços de Contabilidade Consultiva no Litoral Catarinense",
@@ -113,47 +112,6 @@ export default function ServicesPage() {
                   </article>
                 </Reveal>
               ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="bg-forest-diagonal relative overflow-hidden text-ivory">
-          <RevoarWatermark className="absolute -right-12 -bottom-12 h-72 w-72 opacity-[0.07]" />
-
-          <div className="relative z-10 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-12">
-            <div className="grid grid-cols-1 gap-8 rounded-3xl border border-champagne/30 bg-ivory/[0.04] p-8 sm:p-12 lg:grid-cols-12 lg:items-center">
-              <div className="lg:col-span-8">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-champagne">
-                  Migração assistida
-                </p>
-                <h2 className="mt-3 font-display text-3xl leading-tight font-semibold text-ivory sm:text-4xl">
-                  Já tem contador hoje? A Revoar faz a troca inteira por você.
-                </h2>
-              </div>
-              <div className="lg:col-span-4 lg:text-right">
-                <a
-                  href={WHATSAPP_LINKS.migracao}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-champagne-gradient inline-flex items-center gap-3 rounded-xl px-6 py-4 text-sm font-bold text-forest transition-opacity hover:opacity-95"
-                >
-                  <span>Iniciar migração pelo WhatsApp</span>
-                  <svg
-                    width="15"
-                    height="15"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    aria-hidden="true"
-                    className="shrink-0"
-                  >
-                    <path
-                      d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                    />
-                  </svg>
-                </a>
-              </div>
             </div>
           </div>
         </section>

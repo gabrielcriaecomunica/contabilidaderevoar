@@ -85,6 +85,18 @@ export default function RootLayout({
     legalName: SITE_CONFIG.legalName,
     url: SITE_CONFIG.url,
     telephone: "+55-47-99134-0911",
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: "+55-47-99134-0911",
+        contactType: "customer service",
+      },
+      {
+        "@type": "ContactPoint",
+        telephone: "+55-47-99923-5465",
+        contactType: "customer service",
+      },
+    ],
     email: SITE_CONFIG.email,
     foundingDate: "2021",
     taxID: SITE_CONFIG.cnpj,
@@ -103,6 +115,7 @@ export default function RootLayout({
     ],
     sameAs: [
       SITE_CONFIG.social.instagram.url,
+      SITE_CONFIG.social.instagramPersonal.url,
       SITE_CONFIG.social.linkedin.url,
       SITE_CONFIG.social.facebook.url,
     ],
