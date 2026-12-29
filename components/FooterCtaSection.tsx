@@ -175,8 +175,8 @@ export function FooterCtaSection() {
             {SITE_CONFIG.name} · {SITE_CONFIG.regionSummary}
           </span>
           <span>
-            Copyright {new Date().getFullYear()} Contabilidade Revoar. Todos os
-            direitos reservados.
+            © {new Date().getFullYear()} por Cria e Comunica para Contabilidade
+            Revoar. Todos os direitos reservados.
           </span>
         </div>
       </div>
